@@ -5,7 +5,7 @@
 	"contact" : "http://www.grovetown.acidcave.net/indexen.htm",
 	"version" : "1.37",
 	"compatibility" : {
-		"min" : "1.7.0"
+		"min" : "1.8.0"
 	},
 	"modType" : "Town",
 	"chinese" : {

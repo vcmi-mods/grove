@@ -167,8 +167,12 @@
 			},
 			{
 				"bonus" : {
-					"type" : "ENCHANTED",
-					"subtype" : "mirth"
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {
+						"spell" : "core:mirth",
+						"massive" : false
+					}
 					//					"addInfo" : 3
 				},
 				"values" : [
@@ -334,8 +338,12 @@
 			},
 			{
 				"bonus" : {
-					"type" : "ENCHANTED",
-					"subtype" : "mirth",
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {
+						"spell" : "core:mirth",
+						"massive" : false
+					},
 					"icon" : "bonuses/enchantedmirth.png"
 					//					"addInfo" : 3
 				},
@@ -1007,8 +1015,12 @@
 			},
 			{
 				"bonus" : {
-					"type" : "ENCHANTED",
-					"subtype" : "shield",
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {
+						"spell" : "core:shield",
+						"massive" : false
+					},
 					"icon" : "bonuses/enchantedshield.png"
 				},
 				"values" : [
@@ -1402,8 +1414,12 @@
 			},
 			{
 				"bonus" : {
-					"type" : "ENCHANTED",
-					"subtype" : "bloodlust",
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {
+						"spell" : "core:bloodlust",
+						"massive" : false
+					},
 					"icon" : "bonuses/enchantedbloodlust.png"
 				},
 				"values" : [

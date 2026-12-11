@@ -7,7 +7,7 @@
 		},
 		"name" : "Grove",
 		"boat" : "boatFortress",
-		"nativeTerrain" : "swamp",
+		"nativeTerrain" : ["swamp"],
 		"puzzleMap" : {
 			"prefix" : "grove/puzzle-map/PUZ",
 			"pieces" : [
