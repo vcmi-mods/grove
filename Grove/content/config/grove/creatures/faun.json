@@ -56,8 +56,12 @@
 				"val" : 50
 			},
 			"spellMirth" : {
-				"type" : "ENCHANTED",
-				"subtype" : "mirth",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : {
+					"spell" : "core:mirth",
+					"massive" : false
+				},
 				"val" : 1
 				//				"addInfo" : 3
 			}
