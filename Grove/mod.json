@@ -3,7 +3,7 @@
 	"description" : "New town made by New Grove Team & Trith",
 	"author" : "New Grove Team & Trith, mod : Kuririn & Pointer, fixes: avatar, Alyx182008",
 	"contact" : "http://www.grovetown.acidcave.net/indexen.htm",
-	"version" : "1.37",
+	"version" : "1.38",
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
@@ -44,6 +44,15 @@
 		]
 	},
 	"changelog" : {
+		"1.38" : [
+			"Restored selected classic WoG/ERA Grove mechanics, including the Altar of Summoning, Elder Elm, Guardian of Night and hero specialties.",
+			"Rebalanced Stack Experience for non-upgraded creatures while preserving upgraded creature bonuses; recalculated AI and Fight Values.",
+			"Updated hero balance and starting armies, restored Jabress and made Wanre a campaign hero.",
+			"Added six optional classic adventure objects with 39 creature transformations available when the relevant WoG modules are enabled.",
+			"Added HotA Balance and WoG compatibility submods.",
+			"Added creature encyclopedia entries and synchronized descriptions and translations in six languages.",
+			"Converted all BMP graphics to PNG losslessly and corrected specialty icons."
+		],
 		"1.37" : [
 			"Added additional creatures abilities icons by Kurek"
 		],
@@ -131,7 +140,8 @@
 		"config/grove/creatures/treebeard.json",
 		"config/grove/creatures/NightFalcon.json",
 		"config/grove/commander/nightstalker.json",
-		"config/grove/creatures/stack_exp.json"
+		"config/grove/creatures/stack_exp.json",
+		"config/grove/creatures/wiki.json"
 	],
 	"artifacts" : [
 		"config/grove/artifacts/NightFalcon.json"
@@ -159,15 +169,22 @@
 		"config/grove/heroes/velkyn.json",
 		"config/grove/heroes/velve.json",
 		"config/grove/heroes/vlos.json",
-		"config/grove/heroes/wanre.json"
+		"config/grove/heroes/wanre.json",
+		"config/grove/heroes/jabress.json"
 	],
 	"objects" : [
 		"config/grove/dwellings",
 		"config/grove/banks/templeNight.json"
 	],
 
+	"scripts" : [
+		"config/grove/battleEvents.json",
+		"config/grove/spellEffects.json"
+	],
+
 	"spells" : [
 		"config/grove/spells/summonTreebeard.json",
+		"config/grove/spells/guardianOfNight.json",
 		"config/grove/spells/moat.json"
 	]
 }

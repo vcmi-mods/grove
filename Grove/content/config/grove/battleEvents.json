@@ -1,0 +1,24 @@
+{
+	"wanreSummon": {
+		"implements": "battleEvent",
+		"script": "battleEvent/wanreSummon",
+		"priority": 0,
+		"patches": [],
+		"schema": {
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Summon Treebeards}\nSummons two Treebeards per hero level at battle start, with an equal chance to summon one third more."
+	},
+	"moonDeflect": {
+		"implements": "battleEvent",
+		"script": "battleEvent/moonDeflect",
+		"priority": 1000,
+		"patches": [],
+		"schema": {
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Deflect}\nHas a 25% chance to reduce damage received from a creature attack by ${val}%."
+	}
+}

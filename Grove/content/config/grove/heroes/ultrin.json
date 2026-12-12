@@ -14,10 +14,10 @@
 		},
 
 		"images" : {
-			"specialtySmall" : "grove/heroes/ultrin/Un32Defe.bmp",
-			"specialtyLarge" : "grove/heroes/ultrin/Un44Defe.bmp",
-			"large" : "grove/heroes/ultrin/hpl287.bmp",
-			"small" : "grove/heroes/ultrin/hps287.bmp"
+			"specialtySmall" : "grove/heroes/ultrin/Un32Defe.png",
+			"specialtyLarge" : "grove/heroes/ultrin/Un44Defe.png",
+			"large" : "grove/heroes/ultrin/hpl287.png",
+			"small" : "grove/heroes/ultrin/hps287.png"
 		},
 
 		"army" : [

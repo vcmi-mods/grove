@@ -9,7 +9,7 @@
 			"min" : 4
 		},
 		"faction" : "grove",
-		"aiValue" : 4450,
+		"aiValue" : 4852,
 		"attack" : 16,
 		"cost" : {
 			"gold" : 2500,
@@ -20,12 +20,12 @@
 			"min" : 35
 		},
 		"defense" : 19,
-		"fightValue" : 3504,
+		"fightValue" : 4512,
 		"graphics" : {
 			"animation" : "grove/battle/CR291.DEF",
 			"map" : "grove/map/AVW291.def",
-			"iconSmall" : "grove/iconsSmall/CPrS291G.bmp",
-			"iconLarge" : "grove/iconsBig/CPrL291G.bmp",
+			"iconSmall" : "grove/iconsSmall/CPrS291G.png",
+			"iconLarge" : "grove/iconsBig/CPrL291G.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.0,
@@ -51,6 +51,9 @@
 		"abilities" : {
 			"dragon" : {
 				"type" : "DRAGON_NATURE"
+			},
+			"noRetaliation" : {
+				"type" : "BLOCKS_RETALIATION"
 			},
 			"noMorale" : {
 				"type" : "NO_MORALE"

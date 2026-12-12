@@ -9,7 +9,7 @@
 			"min" : 8
 		},
 		"faction" : "grove",
-		"aiValue" : 1045,
+		"aiValue" : 942,
 		"attack" : 9,
 		"cost" : {
 			"gold" : 500
@@ -19,12 +19,12 @@
 			"min" : 13
 		},
 		"defense" : 15,
-		"fightValue" : 939,
+		"fightValue" : 911,
 		"graphics" : {
 			"animation" : "grove/battle/CR287.def",
 			"map" : "grove/map/AVW287.def",
-			"iconSmall" : "grove/iconsSmall/CPrS287G.bmp",
-			"iconLarge" : "grove/iconsBig/CPrL287G.bmp",
+			"iconSmall" : "grove/iconsSmall/CPrS287G.png",
+			"iconLarge" : "grove/iconsBig/CPrL287G.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 0.7,

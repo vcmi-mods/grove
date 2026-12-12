@@ -1,0 +1,61 @@
+{
+	"grove.adventureobjects:groveTransformation": {
+		"types": {
+			"drinkOfMagic": {
+				"rewards": {
+					"modify@1": {
+						"changeCreatures": {
+							"core:giant": "wake-of-gods.level8units:lordOfThunder",
+							"core:titan": "wake-of-gods.level8units:lordOfThunder"
+						},
+						"limiter": {
+							"anyOf": {
+								"appendItems": [
+									{
+										"creatures": [
+											{
+												"type": "core:giant",
+												"amount": 1
+											}
+										]
+									},
+									{
+										"creatures": [
+											{
+												"type": "core:titan",
+												"amount": 1
+											}
+										]
+									}
+								]
+							}
+						}
+					}
+				}
+			},
+			"waterOfLife": {
+				"rewards": {
+					"modify@1": {
+						"changeCreatures": {
+							"wake-of-gods.level8units:bloodDragon": "wake-of-gods.level8units:diamondDragon"
+						},
+						"limiter": {
+							"anyOf": {
+								"appendItems": [
+									{
+										"creatures": [
+											{
+												"type": "wake-of-gods.level8units:bloodDragon",
+												"amount": 1
+											}
+										]
+									}
+								]
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

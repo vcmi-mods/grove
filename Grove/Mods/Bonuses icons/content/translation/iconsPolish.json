@@ -1,0 +1,8 @@
+{
+	"creatures.grove.nightFalcon.bonus.dummyIcon": "{Machina wojenna}\nNie wykonuje kontrataków.",
+	"creatures.grove.nightFalcon.bonus.warmachine": "{Machina wojenna}\nOstrzeliwuje oddziały przeciwnika.",
+	"creatures.grove.moonslayer.bonus.spellPoison": "{Zaklęcie po ataku}\n50% szansy na zatruty strzał.",
+	"creatures.grove.spiderqueen.bonus.spellPoison": "{Zaklęcie po ataku}\n50% szansy na zatruty strzał.",
+	"creatures.grove.spiderprincess.bonus.castsDispelHelpful": "{Czarodziej}\nMoże rozpraszać korzystne zaklęcia co 5 tur.",
+	"creatures.grove.spiderqueen.bonus.castsDispelHelpful": "{Czarodziej}\nMoże rozpraszać korzystne zaklęcia co 3 tur."
+}

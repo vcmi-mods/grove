@@ -5,19 +5,19 @@
 
 		"texts" : {
 			"name" : "Artehel",
-			"biography" : "Artehel is only ent who decided to live among humans. Although forest calls him almost every day, he refuses to come back. On contrary - he wants to bring forest to humans world by summonning mighty Treebeards to serve his cause.",
+			"biography" : "Artehel is only ent who decided to live among humans. Although forest calls him almost every day, he refuses to come back. On contrary - he wants to bring forest to humans world by leading mighty Treebeards into battle for his cause.",
 			"specialty" : {
-				"description" : "Summons some Treebeards at the beginning of the battle.",
+				"description" : "Increases the Attack and Defense of Treebeards by 5% for each completed group of 6 hero levels. Increases their Speed by 1.",
 				"tooltip" : "Creature bonus: Treebeards",
 				"name" : "Treebeards"
 			}
 		},
 
 		"images" : {
-			"specialtySmall" : "grove/heroes/artehel/un32drud.bmp",
-			"specialtyLarge" : "grove/heroes/artehel/un44drud.bmp",
-			"large" : "grove/heroes/artehel/hPL119BS.bmp",
-			"small" : "grove/heroes/artehel/hPS119BS.bmp"
+			"specialtySmall" : "grove/heroes/artehel/un32drud.png",
+			"specialtyLarge" : "grove/heroes/artehel/un44drud.png",
+			"large" : "grove/heroes/artehel/hPL119BS.png",
+			"small" : "grove/heroes/artehel/hPS119BS.png"
 		},
 		"army" : [
 			{
@@ -48,14 +48,7 @@
 			}
 		],
 		"specialty" : {
-			"bonuses" : {
-				"summoner" : {
-					"subtype" : "spell.summonTreebeard",
-					"type" : "OPENING_BATTLE_SPELL",
-					"updater" : "TIMES_HERO_LEVEL",
-					"val" : 3
-				}
-			}
+			"creature" : "treebeard"
 		}
 	}
 }

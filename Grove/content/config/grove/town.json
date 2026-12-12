@@ -2,8 +2,8 @@
 	"grove" : {
 		"alignment" : "neutral",
 		"creatureBackground" : {
-			"120px" : "grove/creature-bg-120px.bmp",
-			"130px" : "grove/creature-bg-130px.bmp"
+			"120px" : "grove/creature-bg-120px.png",
+			"130px" : "grove/creature-bg-130px.png"
 		},
 		"name" : "Grove",
 		"boat" : "boatFortress",
@@ -493,7 +493,7 @@
 					"name" : "Fort"
 				},
 				"grail" : {
-					"description" : "The presence of the Guardian of Night increases weekly creature generation by 50%, provides your kingdom with an additional 5000 gold each day, increases the Attack and Defense strength of a garrison hero by +10 each when defending against a siege and summons Treebeards (quantity depends on hero spellpower).",
+					"description" : "The presence of the Guardian of Night increases weekly creature generation by 50%, provides your kingdom with an additional 5000 gold each day, increases the Attack and Defense strength of a garrison hero by +10 each when defending against a siege and summons one Faerie Dragon per point of the defending hero's Spell Power at battle start. The dragons disappear after the battle.",
 					"bonuses" : [
 						{
 							"type" : "PRIMARY_SKILL",
@@ -507,8 +507,8 @@
 						},
 						{
 							"type" : "OPENING_BATTLE_SPELL",
-							"subtype" : "summonTreebeard",
-							"val" : 3
+							"subtype" : "grove:guardianOfNight",
+							"val" : 1
 						}
 					],
 					"name" : "Guardian of Night"
@@ -578,28 +578,20 @@
 					"name" : "Mage Guild Level 3"
 				},
 				"mageGuild4" : {
-					"cost" : {
-						"crystal" : 8,
-						"gems" : 8,
-						"gold" : 1000,
-						"mercury" : 8,
-						"ore" : 5,
-						"sulfur" : 8,
-						"wood" : 5
-					},
+					"cost" : {},
+					"mode" : "auto",
+					"requires" : [
+						"special1"
+					],
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 4"
 				},
 				"mageGuild5" : {
-					"cost" : {
-						"crystal" : 10,
-						"gems" : 10,
-						"gold" : 1000,
-						"mercury" : 10,
-						"ore" : 5,
-						"sulfur" : 10,
-						"wood" : 5
-					},
+					"cost" : {},
+					"mode" : "auto",
+					"requires" : [
+						"special1"
+					],
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 5"
 				},
@@ -616,9 +608,10 @@
 						"gold" : 5000,
 						"ore" : 5
 					},
-					"description" : "The Resource Silo provides you with an additional +1 crystal each day.",
+					"description" : "The Resource Silo provides you with an additional +1 wood and +1 ore each day.",
 					"produce" : {
-						"crystal" : 1
+						"wood" : 1,
+						"ore" : 1
 					},
 					"name" : "Resource Silo"
 				},
@@ -629,10 +622,16 @@
 					"upgrades" : "shipyard"
 				},
 				"special1" : {
-					"description" : "The Elder Elm increases the Defense strength of any visiting hero by +1.",
+					"description" : "The Elder Elm increases the Defense strength of each visiting hero by +1. Once Mage Guild Level 3 is built, it automatically unlocks levels 4 and 5.",
 					"name" : "Elder Elm",
 					"cost" : {
-						"gold" : 1000
+						"gold" : 2000,
+						"wood" : 5,
+						"mercury" : 5,
+						"ore" : 5,
+						"sulfur" : 5,
+						"crystal" : 5,
+						"gems" : 5
 					},
 					"configuration" : {
 						"visitMode" : "hero",
@@ -663,10 +662,11 @@
 				},
 				"special2" : {
 					"cost" : {
-						"gems" : 5,
-						"gold" : 1000
+						"gems" : 1,
+						"gold" : 5000,
+						"ore" : 5
 					},
-					"description" : "The presence of Wolf Chant adds +2 to a garrison hero's defense skill when defending against a siege.",
+					"description" : "The Altar of Summoning grants +2 Defense during a siege. A visiting hero may claim 3–6 free Treebeards once per week. Unclaimed rewards do not accumulate.",
 					"bonuses" : [
 						{
 							"type" : "PRIMARY_SKILL",
@@ -674,10 +674,23 @@
 							"val" : 2
 						}
 					],
-					"name" : "Wolf Chant",
-					"requires" : [
-						"fort"
-					]
+					"name" : "Altar of Summoning",
+					"manualHeroVisit" : true,
+					"configuration" : {
+						"visitMode" : "once",
+						"canRefuse" : true,
+						"resetParameters" : { "weeks" : 1, "visitors" : true, "rewards" : true },
+						"onVisitedMessage" : "The Treebeards have already been claimed this week.",
+						"onEmptyMessage" : "Make room in your army to receive the Treebeards.",
+						"rewards" : [
+							{
+								"message" : "Do you wish to recruit the Treebeards for free?",
+								"limiter" : { "canReceiveCreatures" : [ { "type" : "grove:treebeard", "amount" : 1 } ] },
+								"creatures" : [ { "type" : "grove:treebeard", "min" : 3, "max" : 6 } ]
+							}
+						]
+					},
+					"requires" : [ "allOf", [ "citadel" ], [ "dwellingLvl5" ] ]
 				},
 				"special3" : {
 					"cost" : {
@@ -826,8 +839,8 @@
 				"sacrifice" : 5,
 				"waterElemental" : 4
 			},
-			"guildWindow" : "grove/town-screen/mage-guild.bmp",
-			"hallBackground" : "grove/town-screen/hallBackground.bmp",
+			"guildWindow" : "grove/town-screen/mage-guild.png",
+			"hallBackground" : "grove/town-screen/hallBackground.png",
 			"hallSlots" : [
 				[
 					[
@@ -919,22 +932,22 @@
 			"icons" : {
 				"fort" : {
 					"built" : {
-						"large" : "grove/icons/fort-builded-big.bmp",
-						"small" : "grove/icons/fort-builded-small.bmp"
+						"large" : "grove/icons/fort-builded-big.png",
+						"small" : "grove/icons/fort-builded-small.png"
 					},
 					"normal" : {
-						"small" : "grove/icons/fort-small.bmp",
-						"large" : "grove/icons/fort-big.bmp"
+						"small" : "grove/icons/fort-small.png",
+						"large" : "grove/icons/fort-big.png"
 					}
 				},
 				"village" : {
 					"built" : {
-						"large" : "grove/icons/hall-builded-big.bmp",
-						"small" : "grove/icons/hall-builded-small.bmp"
+						"large" : "grove/icons/hall-builded-big.png",
+						"small" : "grove/icons/hall-builded-small.png"
 					},
 					"normal" : {
-						"small" : "grove/icons/hall-small.bmp",
-						"large" : "grove/icons/hall-big.bmp"
+						"small" : "grove/icons/hall-small.png",
+						"large" : "grove/icons/hall-big.png"
 					}
 				}
 			},
@@ -1430,7 +1443,7 @@
 				}
 			},
 			"tavernVideo" : "TAVERN.BIK",
-			"townBackground" : "grove/town-screen/background.bmp"
+			"townBackground" : "grove/town-screen/background.png"
 		}
 	}
 }

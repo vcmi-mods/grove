@@ -1,0 +1,16 @@
+{
+	"name": "WoG Level 8 Units Compatibility",
+	"description": "Restores historical Grove transformations for the corresponding WoG creature module.",
+	"author": "Grove restoration contributors",
+	"version": "1.0.0",
+	"modType": "Compatibility",
+	"depends": [
+		"wake-of-gods.level8units"
+	],
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"objects": [
+		"config/grove/wogLevel8Transformations.json"
+	]
+}

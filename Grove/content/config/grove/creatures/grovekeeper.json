@@ -9,7 +9,7 @@
 			"min" : 12
 		},
 		"faction" : "grove",
-		"aiValue" : 362,
+		"aiValue" : 390,
 		"attack" : 8,
 		"cost" : {
 			"gold" : 300
@@ -19,12 +19,12 @@
 			"min" : 3
 		},
 		"defense" : 8,
-		"fightValue" : 360,
+		"fightValue" : 262,
 		"graphics" : {
 			"animation" : "grove/battle/CR284.def",
 			"map" : "grove/map/AvW284.def",
-			"iconSmall" : "grove/iconsSmall/CPrS284G.bmp",
-			"iconLarge" : "grove/iconsBig/CPrL284G.bmp",
+			"iconSmall" : "grove/iconsSmall/CPrS284G.png",
+			"iconLarge" : "grove/iconsBig/CPrL284G.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.0,
@@ -76,9 +76,13 @@
 			"canShoot" : {
 				"type" : "SHOOTER"
 			},
-			"additionalAttack" : {
-				"type" : "ADDITIONAL_ATTACK",
-				"val" : 1
+			"noMeleePenalty" : {
+				"type" : "NO_MELEE_PENALTY"
+			},
+			"castWeakness" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "weakness",
+				"val" : 100
 			},
 			"dispellHelpful" : {
 				"type" : "SPELL_BEFORE_ATTACK",

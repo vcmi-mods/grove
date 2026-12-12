@@ -7,17 +7,17 @@
 			"name" : "Shebali",
 			"biography" : "Dwarves may mine gold from deep underground, but they store it in vaults above ground where Shebali can steal it all at once. Although disowned by her family, she is popular with her guild of Moon Hunters.",
 			"specialty" : {
-				"description" : "Increases the Attack and Defense skills of any Moon Hunters or Moon Slayers for each level attained after 2nd level.",
+				"description" : "Increases the Attack and Defense of Moon Hunters and Moon Slayers by 5% for each completed group of 2 hero levels. Increases their Speed by 1.",
 				"tooltip" : "Specialty bonus: Moon Hunters",
 				"name" : "Moon Hunters"
 			}
 		},
 
 		"images" : {
-			"specialtySmall" : "grove/heroes/shebali/un32hunt.bmp",
-			"specialtyLarge" : "grove/heroes/shebali/un44hunt.bmp",
-			"large" : "grove/heroes/shebali/hpl286.bmp",
-			"small" : "grove/heroes/shebali/hps286.bmp"
+			"specialtySmall" : "grove/heroes/shebali/un32hunt.png",
+			"specialtyLarge" : "grove/heroes/shebali/un44hunt.png",
+			"large" : "grove/heroes/shebali/hpl286.png",
+			"small" : "grove/heroes/shebali/hps286.png"
 		},
 
 		"army" : [

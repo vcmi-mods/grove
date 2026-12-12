@@ -8,16 +8,16 @@
 			"biography" : "Even if the enemy is dominant, Sargh knows how to add strength his faction by providing materials to make city stronger.",
 			"specialty" : {
 				"description" : "Increases kingdom's wood and ore production by 1 per day.",
-				"tooltip" : "?",
+				"tooltip" : "+1 Wood and Ore per day",
 				"name" : "+1 Wood & Ore"
 			}
 		},
 
 		"images" : {
-			"specialtySmall" : "grove/heroes/sargh/Un32WdOr.bmp",
-			"specialtyLarge" : "grove/heroes/sargh/Un44WdOr.bmp",
-			"large" : "grove/heroes/sargh/hpl291.bmp",
-			"small" : "grove/heroes/sargh/hps291.bmp"
+			"specialtySmall" : "grove/heroes/sargh/Un32WdOr.png",
+			"specialtyLarge" : "grove/heroes/sargh/Un44WdOr.png",
+			"large" : "grove/heroes/sargh/hpl291.png",
+			"small" : "grove/heroes/sargh/hps291.png"
 		},
 
 		"army" : [

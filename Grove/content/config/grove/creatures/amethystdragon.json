@@ -9,7 +9,7 @@
 			"min" : 3
 		},
 		"faction" : "grove",
-		"aiValue" : 5335,
+		"aiValue" : 7401,
 		"attack" : 19,
 		"upgrades" : [
 			"saphiredragon"
@@ -23,12 +23,12 @@
 			"min" : 35
 		},
 		"defense" : 25,
-		"fightValue" : 4090,
+		"fightValue" : 6227,
 		"graphics" : {
 			"animation" : "grove/battle/CR292.DEF",
 			"map" : "grove/map/AVW292.def",
-			"iconSmall" : "grove/iconsSmall/CPrS292G.bmp",
-			"iconLarge" : "grove/iconsBig/CPrL292G.bmp",
+			"iconSmall" : "grove/iconsSmall/CPrS292G.png",
+			"iconLarge" : "grove/iconsBig/CPrL292G.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.0,
@@ -52,13 +52,16 @@
 			"dragon" : {
 				"type" : "DRAGON_NATURE"
 			},
+			"noRetaliation" : {
+				"type" : "BLOCKS_RETALIATION"
+			},
 			"noMorale" : {
 				"type" : "NO_MORALE"
 			},
 			"magicResistance" : {
 				"type" : "SPELL_DAMAGE_REDUCTION",
 				"subtype" : "any",
-				"val" : 60
+				"val" : 70
 			}
 		}
 	}

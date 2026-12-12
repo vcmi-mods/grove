@@ -6,7 +6,7 @@
 		},
 		"faction" : "grove",
 		"level" : 0,
-		"aiValue" : 3915,
+		"aiValue" : 650,
 		"special" : true,
 		"attack" : 20,
 		"cost" : {
@@ -17,11 +17,11 @@
 			"min" : 10
 		},
 		"defense" : 10,
-		"fightValue" : 3052,
+		"fightValue" : 700,
 		"graphics" : {
 			"animation" : "grove/battle/falcon.def",
 			"iconLarge" : "grove/iconsBig/falcon-big.png",
-			"iconSmall" : "grove/iconsSmall/falcon.bmp",
+			"iconSmall" : "grove/iconsSmall/falcon.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.0,

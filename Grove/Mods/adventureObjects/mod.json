@@ -1,0 +1,40 @@
+{
+	"name": "Grove Adventure Objects",
+	"description": "Optional historical adventure map objects from Grove ERA.",
+	"author": "New Grove Team & Trith; VCMI restoration",
+	"version": "1.0.0",
+	"modType": "Objects",
+	"keepDisabled": true,
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"objects": [
+		"config/grove/elementalCrystals.json",
+		"config/grove/transformations.json"
+	],
+	"polish": {
+		"translations": [
+			"translation/objectsPolish.json"
+		]
+	},
+	"french": {
+		"translations": [
+			"translation/objectsFrench.json"
+		]
+	},
+	"german": {
+		"translations": [
+			"translation/objectsGerman.json"
+		]
+	},
+	"russian": {
+		"translations": [
+			"translation/objectsRussian.json"
+		]
+	},
+	"chinese": {
+		"translations": [
+			"translation/objectsChinese.json"
+		]
+	}
+}

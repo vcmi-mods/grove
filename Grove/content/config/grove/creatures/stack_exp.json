@@ -373,6 +373,23 @@
 					1,
 					1
 				]
+			},
+			{
+				"bonus" : {
+					"type" : "LUCK"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
 			}
 		]
 	},
@@ -511,19 +528,20 @@
 			},
 			{
 				"bonus" : {
-					"type" : "GENERAL_ATTACK_REDUCTION"
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "grove:moonDeflect"
 				},
 				"values" : [
-					2,
-					4,
 					6,
-					8,
-					10,
 					12,
-					14,
-					16,
 					18,
-					20
+					24,
+					30,
+					36,
+					42,
+					48,
+					54,
+					60
 				]
 			},
 			{
@@ -533,14 +551,14 @@
 				"values" : [
 					0,
 					0,
-					0,
-					1,
-					1,
-					1,
 					1,
 					2,
 					2,
-					2
+					3,
+					3,
+					4,
+					5,
+					6
 				]
 			},
 			{
@@ -715,19 +733,20 @@
 			},
 			{
 				"bonus" : {
-					"type" : "GENERAL_ATTACK_REDUCTION"
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "grove:moonDeflect"
 				},
 				"values" : [
-					2,
-					4,
 					6,
-					8,
-					10,
 					12,
-					14,
-					16,
 					18,
-					20
+					24,
+					30,
+					36,
+					42,
+					48,
+					54,
+					60
 				]
 			},
 			{
@@ -908,6 +927,24 @@
 					2,
 					2,
 					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "GENERAL_DAMAGE_REDUCTION",
+					"subtype" : "damageTypeRanged"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					5,
+					5,
+					10,
+					10,
+					15,
+					15,
+					20
 				]
 			}
 		]
@@ -1246,6 +1283,23 @@
 					2,
 					2,
 					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "MAGIC_RESISTANCE"
+				},
+				"values" : [
+					0,
+					0,
+					5,
+					5,
+					10,
+					10,
+					15,
+					15,
+					20,
+					20
 				]
 			}
 		]
@@ -1596,6 +1650,23 @@
 					0,
 					1,
 					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "ADDITIONAL_RETALIATION"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
 					1,
 					1,
 					1,
@@ -1990,6 +2061,23 @@
 					2,
 					2
 				]
+			},
+			{
+				"bonus" : {
+					"type" : "NO_DISTANCE_PENALTY"
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
 			}
 		]
 	},
@@ -2358,6 +2446,24 @@
 					4,
 					4,
 					5
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "GENERAL_DAMAGE_REDUCTION",
+					"subtype" : "damageTypeMelee"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					5,
+					5,
+					5,
+					10,
+					10,
+					15,
+					15
 				]
 			}
 		]

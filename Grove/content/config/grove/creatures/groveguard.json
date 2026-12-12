@@ -9,7 +9,7 @@
 			"min" : 12
 		},
 		"faction" : "grove",
-		"aiValue" : 293,
+		"aiValue" : 315,
 		"attack" : 7,
 		"cost" : {
 			"gold" : 240
@@ -19,12 +19,12 @@
 			"min" : 3
 		},
 		"defense" : 6,
-		"fightValue" : 300,
+		"fightValue" : 212,
 		"graphics" : {
 			"animation" : "grove/battle/CR283.def",
 			"map" : "grove/map/AvW283.def",
-			"iconSmall" : "grove/iconsSmall/CPrS283G.bmp",
-			"iconLarge" : "grove/iconsBig/CPrL283G.bmp",
+			"iconSmall" : "grove/iconsSmall/CPrS283G.png",
+			"iconLarge" : "grove/iconsBig/CPrL283G.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.0,
@@ -76,6 +76,11 @@
 		},
 		"speed" : 7,
 		"abilities" : {
+			"doubleShot" : {
+				"type" : "ADDITIONAL_ATTACK",
+				"val" : 1,
+				"effectRange" : "ONLY_DISTANCE_FIGHT"
+			},
 			"canShoot" : {
 				"type" : "SHOOTER"
 			},

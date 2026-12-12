@@ -21,8 +21,8 @@
 		"graphics" : {
 			"animation" : "grove/battle/zm181npc.def",
 			"map" : "grove/map/zmm181n.def",
-			"iconSmall" : "grove/iconsSmall/CPrS190n.bmp",
-			"iconLarge" : "grove/iconsBig/CPrL190N.bmp",
+			"iconSmall" : "grove/iconsSmall/CPrS190n.png",
+			"iconLarge" : "grove/iconsBig/CPrL190N.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.0,

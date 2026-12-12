@@ -9,7 +9,7 @@
 			"min" : 8
 		},
 		"faction" : "grove",
-		"aiValue" : 1278,
+		"aiValue" : 1246,
 		"attack" : 10,
 		"cost" : {
 			"gold" : 600
@@ -19,12 +19,12 @@
 			"min" : 13
 		},
 		"defense" : 17,
-		"fightValue" : 1130,
+		"fightValue" : 1125,
 		"graphics" : {
 			"animation" : "grove/battle/CR288.def",
 			"map" : "grove/map/AVW288.def",
-			"iconSmall" : "grove/iconsSmall/CPrS288G.bmp",
-			"iconLarge" : "grove/iconsBig/CPrL288G.bmp",
+			"iconSmall" : "grove/iconsSmall/CPrS288G.png",
+			"iconLarge" : "grove/iconsBig/CPrL288G.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 0.7,
@@ -45,6 +45,12 @@
 		},
 		"speed" : 8,
 		"abilities" : {
+			"deathStare" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "deathStare",
+				"val" : 10,
+				"addInfo" : { "situation" : "melee" }
+			},
 			"reduceDefence" : {
 				"type" : "ENEMY_DEFENCE_REDUCTION",
 				"val" : 20
@@ -52,7 +58,7 @@
 			"fearless" : {
 				"type" : "FEARFUL",
 				"valueType" : "AT_MOST",
-				"description" : "PLACEHOLDER",
+				"description" : "{Fearless}\nDoes not lose its turn due to fear.",
 				"val" : 0
 			},
 			"shield" : {

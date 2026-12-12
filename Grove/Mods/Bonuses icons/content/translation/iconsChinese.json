@@ -1,0 +1,8 @@
+{
+	"creatures.grove.nightFalcon.bonus.dummyIcon": "{战争机器}\n无法反击。",
+	"creatures.grove.nightFalcon.bonus.warmachine": "{战争机器}\n向敌方部队发射弹药。",
+	"creatures.grove.moonslayer.bonus.spellPoison": "{攻击后施法}\n有50%的概率投掷带毒飞刀。",
+	"creatures.grove.spiderqueen.bonus.spellPoison": "{攻击后施法}\n有50%的概率射出毒箭。",
+	"creatures.grove.spiderprincess.bonus.castsDispelHelpful": "{施法者}\n每5回合可驱散有益法术。",
+	"creatures.grove.spiderqueen.bonus.castsDispelHelpful": "{施法者}\n每3回合可驱散有益法术。"
+}

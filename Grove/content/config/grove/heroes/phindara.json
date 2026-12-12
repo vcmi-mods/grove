@@ -7,17 +7,17 @@
 			"name" : "Phindara",
 			"biography" : "Phindara, though an Elf, possesses an uncanny resistance to the gaze of a Basilisk, which has allowed her to control these creatures better than anyone else, including legendary Bron.",
 			"specialty" : {
-				"description" : "Increases the Attack and Defense skills of any Basilisk Riders or Basilisk Champions for each level attained after 5th level.",
+				"description" : "Increases the Attack and Defense of Basilisk Riders and Basilisk Champions by 5% for each completed group of 5 hero levels. Increases their Speed by 1.",
 				"tooltip" : "Specialty bonus: Basilisk Riders",
 				"name" : "Basilisk Riders"
 			}
 		},
 
 		"images" : {
-			"specialtySmall" : "grove/heroes/phindara/un32bsrd.bmp",
-			"specialtyLarge" : "grove/heroes/phindara/un44bsrd.bmp",
-			"large" : "grove/heroes/phindara/hpl288.bmp",
-			"small" : "grove/heroes/phindara/hps288.bmp"
+			"specialtySmall" : "grove/heroes/phindara/un32bsrd.png",
+			"specialtyLarge" : "grove/heroes/phindara/un44bsrd.png",
+			"large" : "grove/heroes/phindara/hpl288.png",
+			"small" : "grove/heroes/phindara/hps288.png"
 		},
 
 		"army" : [

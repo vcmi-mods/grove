@@ -6,17 +6,17 @@
 			"name" : "Jabress",
 			"biography" : "Jabress spent much of her younger days toying with the dark arts, before realizing that such a path usually leads to self-destruction. Today she is feared because she knows everyone's darkest secrets and isn't afraid to expose them.",
 			"specialty" : {
-				"description" : "Casts Weakness with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units.)",
-				"tooltip" : "",
+				"description" : "Casts Weakness with increased effect on lower-tier creatures.",
+				"tooltip" : "Specialty bonus: Weakness",
 				"name" : "Weakness"
 			}
 		},
 
 		"images" : {
-			"specialtySmall" : "grove/heroes/jabress/un32weak.bmp",
-			"specialtyLarge" : "grove/heroes/jabress/un44weak.bmp",
-			"large" : "grove/heroes/jabress/portrait-large.bmp",
-			"small" : "grove/heroes/jabress/portrait-small.bmp"
+			"specialtySmall" : "grove/heroes/jabress/un32weak.png",
+			"specialtyLarge" : "grove/heroes/jabress/un44weak.png",
+			"large" : "grove/heroes/jabress/portrait-large.png",
+			"small" : "grove/heroes/jabress/portrait-small.png"
 		},
 
 		"spellbook" : [
@@ -47,13 +47,7 @@
 			}
 		],
 		"specialty" : {
-			"bonuses" : {
-				"weakness" : {
-					"subtype" : "weakness",
-					"type" : "SPECIAL_SPELL_SCALING",
-					"val" : 3
-				}
-			}
+			"spellFixedAdditive" : "weakness"
 		}
 	}
 }

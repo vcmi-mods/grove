@@ -9,7 +9,7 @@
 			"min" : 16
 		},
 		"faction" : "grove",
-		"aiValue" : 263,
+		"aiValue" : 327,
 		"attack" : 8,
 		"cost" : {
 			"gold" : 160
@@ -19,12 +19,12 @@
 			"min" : 3
 		},
 		"defense" : 5,
-		"fightValue" : 272,
+		"fightValue" : 203,
 		"graphics" : {
 			"animation" : "grove/battle/CR282.def",
 			"map" : "grove/map/avw282.def",
-			"iconSmall" : "grove/iconsSmall/CPrS282G.bmp",
-			"iconLarge" : "grove/iconsBig/CPrL282G.bmp",
+			"iconSmall" : "grove/iconsSmall/CPrS282G.png",
+			"iconLarge" : "grove/iconsBig/CPrL282G.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.0,
@@ -77,10 +77,6 @@
 			},
 			"noMeleePenalty" : {
 				"type" : "NO_MELEE_PENALTY"
-			},
-			"devenseStance" : {
-				"type" : "GENERAL_ATTACK_REDUCTION",
-				"val" : 10
 			},
 			"spellPoison" : {
 				"type" : "SPELL_AFTER_ATTACK",

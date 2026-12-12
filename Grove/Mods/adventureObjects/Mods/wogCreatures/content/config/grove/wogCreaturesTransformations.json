@@ -1,0 +1,79 @@
+{
+	"grove.adventureobjects:groveTransformation": {
+		"types": {
+			"drinkOfMagic": {
+				"rewards": {
+					"modify@1": {
+						"changeCreatures": {
+							"core:monk": "wake-of-gods.creatures:warZealot",
+							"core:zealot": "wake-of-gods.creatures:warZealot",
+							"core:gremlin": "wake-of-gods.creatures:santaGremlin",
+							"core:masterGremlin": "wake-of-gods.creatures:santaGremlin"
+						},
+						"limiter": {
+							"anyOf": {
+								"appendItems": [
+									{
+										"creatures": [
+											{
+												"type": "core:monk",
+												"amount": 1
+											}
+										]
+									},
+									{
+										"creatures": [
+											{
+												"type": "core:zealot",
+												"amount": 1
+											}
+										]
+									},
+									{
+										"creatures": [
+											{
+												"type": "core:gremlin",
+												"amount": 1
+											}
+										]
+									},
+									{
+										"creatures": [
+											{
+												"type": "core:masterGremlin",
+												"amount": 1
+											}
+										]
+									}
+								]
+							}
+						}
+					}
+				}
+			},
+			"waterOfLife": {
+				"rewards": {
+					"modify@1": {
+						"changeCreatures": {
+							"wake-of-gods.creatures:dracolich": "core:blackDragon"
+						},
+						"limiter": {
+							"anyOf": {
+								"appendItems": [
+									{
+										"creatures": [
+											{
+												"type": "wake-of-gods.creatures:dracolich",
+												"amount": 1
+											}
+										]
+									}
+								]
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}
