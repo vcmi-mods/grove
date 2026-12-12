@@ -14,10 +14,10 @@
 		},
 
 		"images" : {
-			"specialtySmall" : "grove/heroes/mrimm/un32logi.bmp",
-			"specialtyLarge" : "grove/heroes/mrimm/un44logi.bmp",
-			"large" : "grove/heroes/mrimm/hpl285.bmp",
-			"small" : "grove/heroes/mrimm/hps285.bmp"
+			"specialtySmall" : "grove/heroes/mrimm/un32logi.png",
+			"specialtyLarge" : "grove/heroes/mrimm/un44logi.png",
+			"large" : "grove/heroes/mrimm/hpl285.png",
+			"small" : "grove/heroes/mrimm/hps285.png"
 		},
 
 		"army" : [

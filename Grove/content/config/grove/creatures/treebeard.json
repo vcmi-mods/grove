@@ -9,7 +9,7 @@
 			"min" : 5
 		},
 		"faction" : "grove",
-		"aiValue" : 1612,
+		"aiValue" : 1253,
 		"attack" : 11,
 		"cost" : {
 			"gold" : 3500,
@@ -20,12 +20,12 @@
 			"min" : 15
 		},
 		"defense" : 18,
-		"fightValue" : 1378,
+		"fightValue" : 1356,
 		"graphics" : {
 			"animation" : "grove/battle/Drzewobrodzi.DEF",
 			"map" : "grove/map/DrzewobrodziS.def",
-			"iconSmall" : "grove/iconsSmall/DrzewobrodziS.bmp",
-			"iconLarge" : "grove/iconsBig/Drzewobrodzi.bmp",
+			"iconSmall" : "grove/iconsSmall/DrzewobrodziS.png",
+			"iconLarge" : "grove/iconsBig/Drzewobrodzi.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.0,

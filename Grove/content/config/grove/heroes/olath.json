@@ -14,14 +14,14 @@
 		},
 
 		"images" : {
-			"specialtySmall" : "grove/heroes/olath/un32crys.bmp",
-			"specialtyLarge" : "grove/heroes/olath/un44crys.bmp",
-			"large" : "grove/heroes/olath/hpl299.bmp",
-			"small" : "grove/heroes/olath/hps299.bmp"
+			"specialtySmall" : "grove/heroes/olath/un32crys.png",
+			"specialtyLarge" : "grove/heroes/olath/un44crys.png",
+			"large" : "grove/heroes/olath/hpl299.png",
+			"small" : "grove/heroes/olath/hps299.png"
 		},
 
 		"spellbook" : [
-			"viewAir"
+			"slow"
 		],
 
 		"army" : [

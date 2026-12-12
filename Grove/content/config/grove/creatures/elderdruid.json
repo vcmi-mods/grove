@@ -9,7 +9,7 @@
 			"min" : 10
 		},
 		"faction" : "grove",
-		"aiValue" : 679,
+		"aiValue" : 684,
 		"attack" : 11,
 		"cost" : {
 			"gold" : 600
@@ -19,12 +19,12 @@
 			"min" : 8
 		},
 		"defense" : 11,
-		"fightValue" : 644,
+		"fightValue" : 565,
 		"graphics" : {
 			"animation" : "grove/battle/CR286.def",
 			"map" : "grove/map/AvW286.def",
-			"iconSmall" : "grove/iconsSmall/CPRS286G.bmp",
-			"iconLarge" : "grove/iconsBig/CPrL286G.bmp",
+			"iconSmall" : "grove/iconsSmall/CPRS286G.png",
+			"iconLarge" : "grove/iconsBig/CPrL286G.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.0,
@@ -46,6 +46,12 @@
 		"abilities" : {
 			"canFly" : {
 				"type" : "FLYING"
+			},
+			"castSlow" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "slow",
+				"val" : 20,
+				"addInfo" : [ 0, 2 ]
 			},
 			"petrify" : {
 				"type" : "SPELL_AFTER_ATTACK",

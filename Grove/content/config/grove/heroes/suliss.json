@@ -14,10 +14,10 @@
 		},
 
 		"images" : {
-			"specialtySmall" : "grove/heroes/suliss/Un32Scri.bmp",
-			"specialtyLarge" : "grove/heroes/suliss/Un44Scri.bmp",
-			"large" : "grove/heroes/suliss/hpl293.bmp",
-			"small" : "grove/heroes/suliss/hps293.bmp"
+			"specialtySmall" : "grove/heroes/suliss/Un32Scri.png",
+			"specialtyLarge" : "grove/heroes/suliss/Un44Scri.png",
+			"large" : "grove/heroes/suliss/hpl293.png",
+			"small" : "grove/heroes/suliss/hps293.png"
 		},
 
 		"spellbook" : [

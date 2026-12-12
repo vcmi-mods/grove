@@ -1,27 +1,28 @@
 {
 	"11wanre" : {
 		"class" : "warden",
+		"special" : true,
 		"female" : false,
 
 		"texts" : {
 			"name" : "Wanre",
-			"biography" : "Though lacking an inherent talent for magic, Wanre possesses a unique bond with the ancient earth creatures that allow him to recover all spell points day by day.",
+			"biography" : "Wanre possesses a unique bond with the ancient creatures of the forest, allowing him to summon Treebeards at the beginning of battle.",
 			"specialty" : {
-				"description" : "Hero recovers all spell points at the start of new day.",
-				"tooltip" : "Specialty bonus: Shamanism",
-				"name" : "Shamanism"
+				"description" : "At the beginning of battle, summons two Treebeards per hero level, with an equal chance to summon one third more (rounded down). They disappear after the battle. Campaign hero.",
+				"tooltip" : "Specialty bonus: Summon Treebeards",
+				"name" : "Summon Treebeards"
 			}
 		},
 
 		"images" : {
-			"specialtySmall" : "grove/heroes/wanre/UN32Summ.bmp",
-			"specialtyLarge" : "grove/heroes/wanre/UN44Summ.bmp",
-			"large" : "grove/heroes/wanre/hpl294.bmp",
-			"small" : "grove/heroes/wanre/hps294.bmp"
+			"specialtySmall" : "grove/heroes/wanre/UN32Summ.png",
+			"specialtyLarge" : "grove/heroes/wanre/UN44Summ.png",
+			"large" : "grove/heroes/wanre/hpl294.png",
+			"small" : "grove/heroes/wanre/hps294.png"
 		},
 
 		"spellbook" : [
-			"slow"
+			"teleport"
 		],
 
 		"army" : [
@@ -54,9 +55,11 @@
 		],
 		"specialty" : {
 			"bonuses" : {
-				"mana" : {
-					"type" : "MANA_PERCENTAGE_REGENERATION",
-					"val" : 100
+				"summoner" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "grove:wanreSummon",
+					"updater" : "TIMES_HERO_LEVEL",
+					"val" : 2
 				}
 			}
 		}

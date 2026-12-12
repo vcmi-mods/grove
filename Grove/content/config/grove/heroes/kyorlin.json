@@ -7,17 +7,17 @@
 			"name" : "Kyorlin",
 			"biography" : "Kyorlin is the only woman admitted into the Inner Circle of the Night Druids. Although she has many admirers among the brethren, the shapeshifter has refused all proposals in order to devote all her time to find peace of mind. Strangely, she hasn't found it yet.",
 			"specialty" : {
-				"description" : "Increases the Attack and Defense skills of any Night Druids or Elder Druids she commands for each level attainded after 4th level.",
+				"description" : "Increases the Attack and Defense of Night Druids and Elder Druids by 5% for each completed group of 4 hero levels. Increases their Speed by 1.",
 				"tooltip" : "Specialty bonus: Night Druids",
 				"name" : "Night Druids"
 			}
 		},
 
 		"images" : {
-			"specialtySmall" : "grove/heroes/kyorlin/un32drud.bmp",
-			"specialtyLarge" : "grove/heroes/kyorlin/un44drud.bmp",
-			"large" : "grove/heroes/kyorlin/hpl284.bmp",
-			"small" : "grove/heroes/kyorlin/hps284.bmp"
+			"specialtySmall" : "grove/heroes/kyorlin/un32drud.png",
+			"specialtyLarge" : "grove/heroes/kyorlin/un44drud.png",
+			"large" : "grove/heroes/kyorlin/hpl284.png",
+			"small" : "grove/heroes/kyorlin/hps284.png"
 		},
 		"army" : [
 			{

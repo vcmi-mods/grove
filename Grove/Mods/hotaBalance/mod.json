@@ -1,0 +1,41 @@
+{
+	"name": "HotA Balance Compatibility",
+	"description": "Adjusts Grove creature, war machine and spell specialties to HotA Balance.",
+	"author": "Grove restoration contributors",
+	"version": "1.0.0",
+	"modType": "Compatibility",
+	"depends": [
+		"hota.gamebalance.heroes"
+	],
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"heroes": [
+		"config/grove/hotaBalanceHeroes.json"
+	],
+	"polish": {
+		"translations": [
+			"translation/balancePolish.json"
+		]
+	},
+	"german": {
+		"translations": [
+			"translation/balanceGerman.json"
+		]
+	},
+	"french": {
+		"translations": [
+			"translation/balanceFrench.json"
+		]
+	},
+	"russian": {
+		"translations": [
+			"translation/balanceRussian.json"
+		]
+	},
+	"chinese": {
+		"translations": [
+			"translation/balanceChinese.json"
+		]
+	}
+}

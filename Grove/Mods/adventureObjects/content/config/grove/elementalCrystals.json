@@ -1,0 +1,437 @@
+{
+	"elementalCrystal": {
+		"name": "Elemental Crystal",
+		"handler": "configurable",
+		"base": {
+			"blockedVisitable": true,
+			"visitableFromTop": true,
+			"removable": true
+		},
+		"types": {
+			"crystalOfEarth": {
+				"name": "Crystal of Earth",
+				"aiValue": 8000,
+				"rmg": {
+					"value": 8000,
+					"rarity": 50,
+					"mapLimit": 1,
+					"zoneLimit": 1
+				},
+				"templates": {
+					"normal": {
+						"animation": "grove/zball1.def",
+						"mask": [
+							"VA"
+						],
+						"visitableFrom": [
+							"+++",
+							"+-+",
+							"+++"
+						],
+						"allowedTerrains": [
+							"dirt",
+							"sand",
+							"grass",
+							"snow",
+							"swamp",
+							"rough",
+							"subterra",
+							"lava"
+						]
+					}
+				},
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"canRefuse": false,
+				"rewards": [
+					{
+						"message": "The Crystal of Earth grants +1 Spell Power, +1 Knowledge, 25 spell points and five Earth Elementals. With sufficient Wisdom, you also learn Summon Earth Elemental. If you have no spell book, you receive one.",
+						"primary": {
+							"spellpower": 1,
+							"knowledge": 1
+						},
+						"manaPoints": 25,
+						"manaOverflowFactor": 100,
+						"spells": [
+							"core:earthElemental"
+						],
+						"creatures": [
+							{
+								"type": "core:earthElemental",
+								"amount": 5
+							}
+						],
+						"limiter": {
+							"canReceiveCreatures": [
+								{
+									"type": "core:earthElemental",
+									"amount": 5
+								}
+							],
+							"artifacts": [
+								"core:spellBook"
+							]
+						},
+						"removeObject": true
+					},
+					{
+						"message": "The Crystal of Earth grants +1 Spell Power, +1 Knowledge, 25 spell points and five Earth Elementals. With sufficient Wisdom, you also learn Summon Earth Elemental. If you have no spell book, you receive one.",
+						"primary": {
+							"spellpower": 1,
+							"knowledge": 1
+						},
+						"manaPoints": 25,
+						"manaOverflowFactor": 100,
+						"spells": [
+							"core:earthElemental"
+						],
+						"artifacts": [
+							"core:spellBook"
+						],
+						"creatures": [
+							{
+								"type": "core:earthElemental",
+								"amount": 5
+							}
+						],
+						"limiter": {
+							"canReceiveCreatures": [
+								{
+									"type": "core:earthElemental",
+									"amount": 5
+								}
+							],
+							"noneOf": [
+								{
+									"artifacts": [
+										"core:spellBook"
+									]
+								}
+							]
+						},
+						"removeObject": true
+					}
+				],
+				"onEmptyMessage": "You need room in your army for the five Elementals. The crystal remains here."
+			},
+			"crystalOfFire": {
+				"name": "Crystal of Fire",
+				"aiValue": 8000,
+				"rmg": {
+					"value": 8000,
+					"rarity": 50,
+					"mapLimit": 1,
+					"zoneLimit": 1
+				},
+				"templates": {
+					"normal": {
+						"animation": "grove/zball2.def",
+						"mask": [
+							"VA"
+						],
+						"visitableFrom": [
+							"+++",
+							"+-+",
+							"+++"
+						],
+						"allowedTerrains": [
+							"dirt",
+							"sand",
+							"grass",
+							"snow",
+							"swamp",
+							"rough",
+							"subterra",
+							"lava"
+						]
+					}
+				},
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"canRefuse": false,
+				"rewards": [
+					{
+						"message": "The Crystal of Fire grants +1 Spell Power, +1 Knowledge, 25 spell points and five Fire Elementals. With sufficient Wisdom, you also learn Summon Fire Elemental. If you have no spell book, you receive one.",
+						"primary": {
+							"spellpower": 1,
+							"knowledge": 1
+						},
+						"manaPoints": 25,
+						"manaOverflowFactor": 100,
+						"spells": [
+							"core:fireElemental"
+						],
+						"creatures": [
+							{
+								"type": "core:fireElemental",
+								"amount": 5
+							}
+						],
+						"limiter": {
+							"canReceiveCreatures": [
+								{
+									"type": "core:fireElemental",
+									"amount": 5
+								}
+							],
+							"artifacts": [
+								"core:spellBook"
+							]
+						},
+						"removeObject": true
+					},
+					{
+						"message": "The Crystal of Fire grants +1 Spell Power, +1 Knowledge, 25 spell points and five Fire Elementals. With sufficient Wisdom, you also learn Summon Fire Elemental. If you have no spell book, you receive one.",
+						"primary": {
+							"spellpower": 1,
+							"knowledge": 1
+						},
+						"manaPoints": 25,
+						"manaOverflowFactor": 100,
+						"spells": [
+							"core:fireElemental"
+						],
+						"artifacts": [
+							"core:spellBook"
+						],
+						"creatures": [
+							{
+								"type": "core:fireElemental",
+								"amount": 5
+							}
+						],
+						"limiter": {
+							"canReceiveCreatures": [
+								{
+									"type": "core:fireElemental",
+									"amount": 5
+								}
+							],
+							"noneOf": [
+								{
+									"artifacts": [
+										"core:spellBook"
+									]
+								}
+							]
+						},
+						"removeObject": true
+					}
+				],
+				"onEmptyMessage": "You need room in your army for the five Elementals. The crystal remains here."
+			},
+			"crystalOfWater": {
+				"name": "Crystal of Water",
+				"aiValue": 8000,
+				"rmg": {
+					"value": 8000,
+					"rarity": 50,
+					"mapLimit": 1,
+					"zoneLimit": 1
+				},
+				"templates": {
+					"normal": {
+						"animation": "grove/zball3.def",
+						"mask": [
+							"VA"
+						],
+						"visitableFrom": [
+							"+++",
+							"+-+",
+							"+++"
+						],
+						"allowedTerrains": [
+							"dirt",
+							"sand",
+							"grass",
+							"snow",
+							"swamp",
+							"rough",
+							"subterra",
+							"lava"
+						]
+					}
+				},
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"canRefuse": false,
+				"rewards": [
+					{
+						"message": "The Crystal of Water grants +1 Spell Power, +1 Knowledge, 25 spell points and five Water Elementals. With sufficient Wisdom, you also learn Summon Water Elemental. If you have no spell book, you receive one.",
+						"primary": {
+							"spellpower": 1,
+							"knowledge": 1
+						},
+						"manaPoints": 25,
+						"manaOverflowFactor": 100,
+						"spells": [
+							"core:waterElemental"
+						],
+						"creatures": [
+							{
+								"type": "core:waterElemental",
+								"amount": 5
+							}
+						],
+						"limiter": {
+							"canReceiveCreatures": [
+								{
+									"type": "core:waterElemental",
+									"amount": 5
+								}
+							],
+							"artifacts": [
+								"core:spellBook"
+							]
+						},
+						"removeObject": true
+					},
+					{
+						"message": "The Crystal of Water grants +1 Spell Power, +1 Knowledge, 25 spell points and five Water Elementals. With sufficient Wisdom, you also learn Summon Water Elemental. If you have no spell book, you receive one.",
+						"primary": {
+							"spellpower": 1,
+							"knowledge": 1
+						},
+						"manaPoints": 25,
+						"manaOverflowFactor": 100,
+						"spells": [
+							"core:waterElemental"
+						],
+						"artifacts": [
+							"core:spellBook"
+						],
+						"creatures": [
+							{
+								"type": "core:waterElemental",
+								"amount": 5
+							}
+						],
+						"limiter": {
+							"canReceiveCreatures": [
+								{
+									"type": "core:waterElemental",
+									"amount": 5
+								}
+							],
+							"noneOf": [
+								{
+									"artifacts": [
+										"core:spellBook"
+									]
+								}
+							]
+						},
+						"removeObject": true
+					}
+				],
+				"onEmptyMessage": "You need room in your army for the five Elementals. The crystal remains here."
+			},
+			"crystalOfAir": {
+				"name": "Crystal of Air",
+				"aiValue": 8000,
+				"rmg": {
+					"value": 8000,
+					"rarity": 50,
+					"mapLimit": 1,
+					"zoneLimit": 1
+				},
+				"templates": {
+					"normal": {
+						"animation": "grove/zball4.def",
+						"mask": [
+							"VA"
+						],
+						"visitableFrom": [
+							"+++",
+							"+-+",
+							"+++"
+						],
+						"allowedTerrains": [
+							"dirt",
+							"sand",
+							"grass",
+							"snow",
+							"swamp",
+							"rough",
+							"subterra",
+							"lava"
+						]
+					}
+				},
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"canRefuse": false,
+				"rewards": [
+					{
+						"message": "The Crystal of Air grants +1 Spell Power, +1 Knowledge, 25 spell points and five Air Elementals. With sufficient Wisdom, you also learn Summon Air Elemental. If you have no spell book, you receive one.",
+						"primary": {
+							"spellpower": 1,
+							"knowledge": 1
+						},
+						"manaPoints": 25,
+						"manaOverflowFactor": 100,
+						"spells": [
+							"core:airElemental"
+						],
+						"creatures": [
+							{
+								"type": "core:airElemental",
+								"amount": 5
+							}
+						],
+						"limiter": {
+							"canReceiveCreatures": [
+								{
+									"type": "core:airElemental",
+									"amount": 5
+								}
+							],
+							"artifacts": [
+								"core:spellBook"
+							]
+						},
+						"removeObject": true
+					},
+					{
+						"message": "The Crystal of Air grants +1 Spell Power, +1 Knowledge, 25 spell points and five Air Elementals. With sufficient Wisdom, you also learn Summon Air Elemental. If you have no spell book, you receive one.",
+						"primary": {
+							"spellpower": 1,
+							"knowledge": 1
+						},
+						"manaPoints": 25,
+						"manaOverflowFactor": 100,
+						"spells": [
+							"core:airElemental"
+						],
+						"artifacts": [
+							"core:spellBook"
+						],
+						"creatures": [
+							{
+								"type": "core:airElemental",
+								"amount": 5
+							}
+						],
+						"limiter": {
+							"canReceiveCreatures": [
+								{
+									"type": "core:airElemental",
+									"amount": 5
+								}
+							],
+							"noneOf": [
+								{
+									"artifacts": [
+										"core:spellBook"
+									]
+								}
+							]
+						},
+						"removeObject": true
+					}
+				],
+				"onEmptyMessage": "You need room in your army for the five Elementals. The crystal remains here."
+			}
+		}
+	}
+}

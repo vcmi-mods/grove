@@ -7,22 +7,21 @@
 			"name" : "Velkyn",
 			"biography" : "Said to be a sacred child, Velkyn was blinded during a Dark Ritual. Nowadays he leads a solitary life in the damp tunnels and caves of the world, but is often summoned back to create a concealing veil of darkness.",
 			"specialty" : {
-				"description" : "Casts Blind with increased effect, based on hero level compared to the level of the target unit.",
-				"tooltip" : "?",
-				"name" : "Blind"
+				"description" : "At the start of each day, covers the surrounding area in darkness for enemy players within a radius of 5 tiles.",
+				"tooltip" : "Mobile Cover of Darkness",
+				"name" : "Cover of Darkness"
 			}
 		},
 
 		"images" : {
-			"specialtySmall" : "grove/heroes/velkyn/UN32Blnd.bmp",
-			"specialtyLarge" : "grove/heroes/velkyn/UN44Blnd.bmp",
-			"large" : "grove/heroes/velkyn/hpl296.bmp",
-			"small" : "grove/heroes/velkyn/hps296.bmp"
+			"specialtySmall" : "grove/heroes/velkyn/UN32Dark.png",
+			"specialtyLarge" : "grove/heroes/velkyn/UN44Dark.png",
+			"large" : "grove/heroes/velkyn/hpl296.png",
+			"small" : "grove/heroes/velkyn/hps296.png"
 		},
 
 		"spellbook" : [
-			"haste",
-			"blind"
+			"haste"
 		],
 
 		"army" : [
@@ -54,10 +53,9 @@
 		],
 		"specialty" : {
 			"bonuses" : {
-				"blind" : {
-					"subtype" : "blind",
-					"type" : "SPECIAL_SPELL_SCALING",
-					"val" : 3
+				"mobileDarkness" : {
+					"type" : "DARKNESS",
+					"val" : 5
 				}
 			}
 		}

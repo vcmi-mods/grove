@@ -1,0 +1,8 @@
+{
+	"creatures.grove.nightFalcon.bonus.dummyIcon": "{Kriegsmaschine}\nKann nicht zurückschlagen.",
+	"creatures.grove.nightFalcon.bonus.warmachine": "{Kriegsmaschine}\nSchießt Geschosse auf gegnerische Truppen.",
+	"creatures.grove.moonslayer.bonus.spellPoison": "{Zauber nach Angriff}\n50 % Chance auf einen vergifteten Messerwurf.",
+	"creatures.grove.spiderqueen.bonus.spellPoison": "{Zauber nach Angriff}\n50 % Chance auf einen vergifteten Pfeil.",
+	"creatures.grove.spiderprincess.bonus.castsDispelHelpful": "{Verzauberer}\nKann hilfreiche Zauber alle 5 Runden bannen.",
+	"creatures.grove.spiderqueen.bonus.castsDispelHelpful": "{Verzauberer}\nKann hilfreiche Zauber alle 3 Runden bannen."
+}

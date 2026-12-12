@@ -7,17 +7,17 @@
 			"name" : "Sithyrr",
 			"biography" : "As the forest guardians, the Night Elves do not craft Ballistas themselves and prefer to capture war machines in combat against human castles along the border. Sithyrr has become the Grove's leading expert in its deployment.",
 			"specialty" : {
-				"description" : "Increses the Attack and Defense skill of any Ballista for each level attained after 4th level.",
+				"description" : "Increases the Attack and Defense of Ballistas by 5% for each completed group of 5 hero levels.",
 				"tooltip" : "Specialty bonus: Ballista",
 				"name" : "Ballista"
 			}
 		},
 
 		"images" : {
-			"specialtySmall" : "grove/heroes/sithyrr/un32ball.bmp",
-			"specialtyLarge" : "grove/heroes/sithyrr/un44ball.bmp",
-			"large" : "grove/heroes/sithyrr/hpl290.bmp",
-			"small" : "grove/heroes/sithyrr/hps290.bmp"
+			"specialtySmall" : "grove/heroes/sithyrr/un32ball.png",
+			"specialtyLarge" : "grove/heroes/sithyrr/un44ball.png",
+			"large" : "grove/heroes/sithyrr/hpl290.png",
+			"small" : "grove/heroes/sithyrr/hps290.png"
 		},
 
 		"army" : [

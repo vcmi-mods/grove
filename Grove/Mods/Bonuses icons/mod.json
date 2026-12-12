@@ -23,5 +23,30 @@
 		"config/treebeard.json",
 		"config/NightFalcon.json",
 		"config/stack_exp.json"
-	]
+	],
+	"polish": {
+		"translations": [
+			"translation/iconsPolish.json"
+		]
+	},
+	"french": {
+		"translations": [
+			"translation/iconsFrench.json"
+		]
+	},
+	"german": {
+		"translations": [
+			"translation/iconsGerman.json"
+		]
+	},
+	"russian": {
+		"translations": [
+			"translation/iconsRussian.json"
+		]
+	},
+	"chinese": {
+		"translations": [
+			"translation/iconsChinese.json"
+		]
+	}
 }

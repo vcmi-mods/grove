@@ -1,0 +1,30 @@
+{
+	"guardianSummon": {
+		"implements": "spellEffect",
+		"script": "spells/guardianSummon",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"id": {
+					"type": "string"
+				},
+				"permanent": {
+					"type": "boolean"
+				},
+				"exclusive": {
+					"type": "boolean"
+				},
+				"summonByHealth": {
+					"type": "boolean"
+				},
+				"summonSameUnit": {
+					"type": "boolean"
+				}
+			},
+			"additionalProperties": false
+		}
+	}
+}

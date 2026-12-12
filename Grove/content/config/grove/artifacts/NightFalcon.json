@@ -9,11 +9,11 @@
 		"slot" : "MACH1",
 		"text" : {
 			"name" : "Night Falcon",
-			"description" : "{Night Falcon}\r\n\r\nThe powerfull kind of Ballista can also paralyze targeted units from the distance.",
+			"description" : "{Night Falcon}\r\n\r\nA ranged war machine with a 20% chance to paralyze the target of a shot.",
 			"event" : "Breaking through the swamps and thickets, you do not expect to come across an abandoned siege machine. You look around if there is anyone around and you hire it to join the army."
 		},
 		"graphics" : {
-			"image" : "grove/iconsSmall/artifacts/falcon.bmp",
+			"image" : "grove/iconsSmall/artifacts/falcon.png",
 			"map" : "grove/map/artifacts/avcnbksm.def",
 			"scenarioBonus" : "grove/scenarioBonuses/bonusBlank.png"
 		}

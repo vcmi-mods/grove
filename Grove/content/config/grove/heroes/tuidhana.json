@@ -16,8 +16,8 @@
 		"images" : {
 			"specialtySmall" : "grove/heroes/tuidhana/Un32Fmag",
 			"specialtyLarge" : "grove/heroes/tuidhana/Un44Fmag",
-			"large" : "grove/heroes/tuidhana/hpl300.bmp",
-			"small" : "grove/heroes/tuidhana/hps300.bmp"
+			"large" : "grove/heroes/tuidhana/hpl300.png",
+			"small" : "grove/heroes/tuidhana/hps300.png"
 		},
 
 		"spellbook" : [
@@ -27,18 +27,18 @@
 		"army" : [
 			{
 				"creature" : "faun",
-				"max" : 30,
-				"min" : 20
+				"max" : 20,
+				"min" : 10
 			},
 			{
 				"creature" : "moonhunter",
-				"max" : 10,
-				"min" : 8
+				"max" : 7,
+				"min" : 4
 			},
 			{
 				"creature" : "groveguard",
-				"max" : 6,
-				"min" : 4
+				"max" : 4,
+				"min" : 2
 			}
 		],
 

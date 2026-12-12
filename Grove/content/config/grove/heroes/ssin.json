@@ -14,14 +14,14 @@
 		},
 
 		"images" : {
-			"specialtySmall" : "grove/heroes/ssin/un32sorc.bmp",
-			"specialtyLarge" : "grove/heroes/ssin/un44sorc.bmp",
-			"large" : "grove/heroes/ssin/hpl297.bmp",
-			"small" : "grove/heroes/ssin/hps297.bmp"
+			"specialtySmall" : "grove/heroes/ssin/un32sorc.png",
+			"specialtyLarge" : "grove/heroes/ssin/un44sorc.png",
+			"large" : "grove/heroes/ssin/hpl297.png",
+			"small" : "grove/heroes/ssin/hps297.png"
 		},
 
 		"spellbook" : [
-			"shield"
+			"magicArrow"
 		],
 
 		"army" : [
