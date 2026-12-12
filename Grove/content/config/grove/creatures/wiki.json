@@ -1,53 +1,53 @@
 {
-	"faun": {
-		"description": "Fauns are inexpensive frontline fighters. Veteran training: from rank 5, they gain +1 Luck in addition to their existing experience bonuses."
+	"faun" : {
+		"description" : "Fauns are inexpensive frontline fighters. Veteran training: from rank 5, they gain +1 Luck in addition to their existing experience bonuses."
 	},
-	"armedfaun": {
-		"description": "Armed Fauns are the upgraded frontline troops of the Grove."
+	"armedfaun" : {
+		"description" : "Armed Fauns are the upgraded frontline troops of the Grove."
 	},
-	"moonhunter": {
-		"description": "Moon Hunters fight at range or in melee without a melee penalty. Veteran training: their total ammunition increases from 2 at rank 0 to 8 at rank 10 (before other bonuses). Their rank-based Deflect has a 25% chance to reduce incoming physical damage by 6% per rank."
+	"moonhunter" : {
+		"description" : "Moon Hunters fight at range or in melee without a melee penalty. Veteran training: their total ammunition increases from 2 at rank 0 to 8 at rank 10 (before other bonuses). Their rank-based Deflect has a 25% chance to reduce incoming physical damage by 6% per rank."
 	},
-	"moonslayer": {
-		"description": "Moon Slayers are upgraded Moon Hunters with poisonous attacks. Their rank-based Deflect has a 25% chance to reduce incoming physical damage by 6% per rank."
+	"moonslayer" : {
+		"description" : "Moon Slayers are upgraded Moon Hunters with poisonous attacks. Their rank-based Deflect has a 25% chance to reduce incoming physical damage by 6% per rank."
 	},
-	"groveguard": {
-		"description": "Grove Guards shoot twice and dispel helpful spells before ranged attacks. Veteran training: incoming ranged physical damage is reduced by 5% at rank 4, 10% at rank 6, 15% at rank 8 and 20% at rank 10."
+	"groveguard" : {
+		"description" : "Grove Guards shoot twice and dispel helpful spells before ranged attacks. Veteran training: incoming ranged physical damage is reduced by 5% at rank 4, 10% at rank 6, 15% at rank 8 and 20% at rank 10."
 	},
-	"grovekeeper": {
-		"description": "Grove Keepers fight without a melee penalty, dispel helpful spells before ranged attacks and can inflict Weakness."
+	"grovekeeper" : {
+		"description" : "Grove Keepers fight without a melee penalty, dispel helpful spells before ranged attacks and can inflict Weakness."
 	},
-	"nightdruid": {
-		"description": "Night Druids can fly and petrify enemies. Veteran training: they gain 5% magic resistance at rank 3, 10% at rank 5, 15% at rank 7 and 20% at rank 9."
+	"nightdruid" : {
+		"description" : "Night Druids can fly and petrify enemies. Veteran training: they gain 5% magic resistance at rank 3, 10% at rank 5, 15% at rank 7 and 20% at rank 9."
 	},
-	"elderdruid": {
-		"description": "Elder Druids can fly, petrify enemies and inflict Slow."
+	"elderdruid" : {
+		"description" : "Elder Druids can fly, petrify enemies and inflict Slow."
 	},
-	"basiliskrider": {
-		"description": "Basilisk Riders reduce enemy Defence. Veteran training: from rank 6, they gain one additional retaliation per round."
+	"basiliskrider" : {
+		"description" : "Basilisk Riders reduce enemy Defence. Veteran training: from rank 6, they gain one additional retaliation per round."
 	},
-	"basiliskchampion": {
-		"description": "Basilisk Champions reduce enemy Defence, resist melee damage and possess Death Stare."
+	"basiliskchampion" : {
+		"description" : "Basilisk Champions reduce enemy Defence, resist melee damage and possess Death Stare."
 	},
-	"spiderprincess": {
-		"description": "Spider Princesses are ranged troops. Veteran training: from rank 7, their ranged attacks no longer suffer the distance penalty. Other ranged penalties are unaffected."
+	"spiderprincess" : {
+		"description" : "Spider Princesses are ranged troops. Veteran training: from rank 7, their ranged attacks no longer suffer the distance penalty. Other ranged penalties are unaffected."
 	},
-	"spiderqueen": {
-		"description": "Spider Queens are upgraded ranged troops with poisonous attacks."
+	"spiderqueen" : {
+		"description" : "Spider Queens are upgraded ranged troops with poisonous attacks."
 	},
-	"quartzdragon": {
-		"description": "Quartz Dragons reduce incoming spell damage and block retaliation. Veteran training: incoming melee physical damage is reduced by 5% at rank 4, 10% at rank 7 and 15% at rank 9."
+	"quartzdragon" : {
+		"description" : "Quartz Dragons reduce incoming spell damage and block retaliation. Veteran training: incoming melee physical damage is reduced by 5% at rank 4, 10% at rank 7 and 15% at rank 9."
 	},
-	"amethystdragon": {
-		"description": "Amethyst Dragons reduce incoming spell damage and block retaliation. They may be upgraded to Saphire Dragons."
+	"amethystdragon" : {
+		"description" : "Amethyst Dragons reduce incoming spell damage and block retaliation. They may be upgraded to Saphire Dragons."
 	},
-	"saphiredragon": {
-		"description": "Saphire Dragons are the final upgrade in the Grove dragon line, with strong resistance to spell damage."
+	"saphiredragon" : {
+		"description" : "Saphire Dragons are the final upgrade in the Grove dragon line, with strong resistance to spell damage."
 	},
-	"treebeard": {
-		"description": "Treebeards are heavy troops with a chance to paralyze enemies."
+	"treebeard" : {
+		"description" : "Treebeards are heavy troops with a chance to paralyze enemies."
 	},
-	"nightFalcon": {
-		"description": "Night Falcons are ranged war machines with a chance to paralyze enemies."
+	"nightFalcon" : {
+		"description" : "Night Falcons are ranged war machines with a chance to paralyze enemies."
 	}
 }

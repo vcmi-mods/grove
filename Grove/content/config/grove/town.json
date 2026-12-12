@@ -679,18 +679,43 @@
 					"configuration" : {
 						"visitMode" : "once",
 						"canRefuse" : true,
-						"resetParameters" : { "weeks" : 1, "visitors" : true, "rewards" : true },
+						"resetParameters" : {
+							"weeks" : 1,
+							"visitors" : true,
+							"rewards" : true
+						},
 						"onVisitedMessage" : "The Treebeards have already been claimed this week.",
 						"onEmptyMessage" : "Make room in your army to receive the Treebeards.",
 						"rewards" : [
 							{
 								"message" : "Do you wish to recruit the Treebeards for free?",
-								"limiter" : { "canReceiveCreatures" : [ { "type" : "grove:treebeard", "amount" : 1 } ] },
-								"creatures" : [ { "type" : "grove:treebeard", "min" : 3, "max" : 6 } ]
+								"limiter" : {
+									"canReceiveCreatures" : [
+										{
+											"type" : "grove:treebeard",
+											"amount" : 1
+										}
+									]
+								},
+								"creatures" : [
+									{
+										"type" : "grove:treebeard",
+										"min" : 3,
+										"max" : 6
+									}
+								]
 							}
 						]
 					},
-					"requires" : [ "allOf", [ "citadel" ], [ "dwellingLvl5" ] ]
+					"requires" : [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"dwellingLvl5"
+						]
+					]
 				},
 				"special3" : {
 					"cost" : {

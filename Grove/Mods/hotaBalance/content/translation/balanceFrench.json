@@ -1,8 +1,8 @@
 {
-	"hero.grove.01kyorlin.specialty.description": "Augmente l’attaque et la défense des Druides de la Nuit et Druides Anciens de 20% par tranche complète de 4 niveaux du héros. Augmente leur vitesse de 1.",
-	"hero.grove.03shebali.specialty.description": "Augmente l’attaque et la défense des Chasseurs de Lune et Tueurs de Lune de 20% par tranche complète de 2 niveaux du héros. Augmente leur vitesse de 1.",
-	"hero.grove.05phindara.specialty.description": "Augmente l’attaque et la défense des Cavaliers de Basilic et Champions de Basilic de 20% par tranche complète de 5 niveaux du héros. Augmente leur vitesse de 1.",
-	"hero.grove.07sithyrr.specialty.description": "Augmente l’attaque et la défense des balistes de 30% par tranche complète de 5 niveaux du héros.",
-	"hero.grove.artehel.specialty.description": "Augmente l’attaque et la défense des Barbes d’Arbres de 20 % par tranche complète de 6 niveaux du héros. Augmente leur vitesse de 1.",
-	"hero.grove.09jabress.specialty.description": "Lance Faiblesse avec une réduction supplémentaire de l’attaque de 4 pour les créatures de niveaux 1–2, de 6 pour les niveaux 3–4, de 8 pour les niveaux 5–6 et de 10 pour le niveau 7."
+	"hero.grove.01kyorlin.specialty.description" : "Augmente l’attaque et la défense des Druides de la Nuit et Druides Anciens de 20% par tranche complète de 4 niveaux du héros. Augmente leur vitesse de 1.",
+	"hero.grove.03shebali.specialty.description" : "Augmente l’attaque et la défense des Chasseurs de Lune et Tueurs de Lune de 20% par tranche complète de 2 niveaux du héros. Augmente leur vitesse de 1.",
+	"hero.grove.05phindara.specialty.description" : "Augmente l’attaque et la défense des Cavaliers de Basilic et Champions de Basilic de 20% par tranche complète de 5 niveaux du héros. Augmente leur vitesse de 1.",
+	"hero.grove.07sithyrr.specialty.description" : "Augmente l’attaque et la défense des balistes de 30% par tranche complète de 5 niveaux du héros.",
+	"hero.grove.artehel.specialty.description" : "Augmente l’attaque et la défense des Barbes d’Arbres de 20 % par tranche complète de 6 niveaux du héros. Augmente leur vitesse de 1.",
+	"hero.grove.09jabress.specialty.description" : "Lance Faiblesse avec une réduction supplémentaire de l’attaque de 4 pour les créatures de niveaux 1–2, de 6 pour les niveaux 3–4, de 8 pour les niveaux 5–6 et de 10 pour le niveau 7."
 }

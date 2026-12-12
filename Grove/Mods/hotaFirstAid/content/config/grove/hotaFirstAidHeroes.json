@@ -1,8 +1,8 @@
 {
-	"grove:12vlos": {
-		"texts": {
-			"specialty": {
-				"description": "Receives a 5% per hero level bonus to the bonus Health provided by the First Aid Tent."
+	"grove:12vlos" : {
+		"texts" : {
+			"specialty" : {
+				"description" : "Receives a 5% per hero level bonus to the bonus Health provided by the First Aid Tent."
 			}
 		}
 	}

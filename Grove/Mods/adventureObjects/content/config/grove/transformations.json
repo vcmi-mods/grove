@@ -1,34 +1,34 @@
 {
-	"groveTransformation": {
-		"name": "Grove Transformation",
-		"handler": "configurable",
-		"base": {
-			"blockedVisitable": true,
-			"visitableFromTop": true,
-			"removable": true
+	"groveTransformation" : {
+		"name" : "Grove Transformation",
+		"handler" : "configurable",
+		"base" : {
+			"blockedVisitable" : true,
+			"visitableFromTop" : true,
+			"removable" : true
 		},
-		"types": {
-			"drinkOfMagic": {
-				"name": "Drink of Magic",
-				"aiValue": 10000,
-				"rmg": {
-					"value": 10000,
-					"rarity": 25,
-					"mapLimit": 1,
-					"zoneLimit": 1
+		"types" : {
+			"drinkOfMagic" : {
+				"name" : "Drink of Magic",
+				"aiValue" : 10000,
+				"rmg" : {
+					"value" : 10000,
+					"rarity" : 25,
+					"mapLimit" : 1,
+					"zoneLimit" : 1
 				},
-				"templates": {
-					"normal": {
-						"animation": "grove/zball5.def",
-						"mask": [
+				"templates" : {
+					"normal" : {
+						"animation" : "grove/zball5.def",
+						"mask" : [
 							"VA"
 						],
-						"visitableFrom": [
+						"visitableFrom" : [
 							"+++",
 							"+-+",
 							"+++"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dirt",
 							"sand",
 							"grass",
@@ -40,158 +40,158 @@
 						]
 					}
 				},
-				"visitMode": "once",
-				"selectMode": "selectFirst",
-				"canRefuse": false,
-				"rewards": [
+				"visitMode" : "once",
+				"selectMode" : "selectFirst",
+				"canRefuse" : false,
+				"rewards" : [
 					{
-						"message": "Drink of Magic transforms all eligible stacks in your army, preserving their numbers and 75% of their experience.",
-						"changeCreatures": {
-							"core:archer": "core:marksman",
-							"core:woodElf": "core:sharpshooter",
-							"core:grandElf": "core:sharpshooter",
-							"core:mage": "core:enchanter",
-							"core:archMage": "core:enchanter",
-							"core:gog": "core:magog",
-							"core:lich": "core:powerLich",
-							"core:beholder": "core:evilEye",
-							"core:medusa": "core:medusaQueen",
-							"core:orc": "core:orcChieftain",
-							"core:cyclop": "core:cyclopKing",
-							"grove:moonhunter": "grove:moonslayer",
-							"grove:groveguard": "grove:grovekeeper",
-							"grove:spiderprincess": "grove:spiderqueen",
-							"core:waterElemental": "core:iceElemental",
-							"core:airElemental": "core:stormElemental"
+						"message" : "Drink of Magic transforms all eligible stacks in your army, preserving their numbers and 75% of their experience.",
+						"changeCreatures" : {
+							"core:archer" : "core:marksman",
+							"core:woodElf" : "core:sharpshooter",
+							"core:grandElf" : "core:sharpshooter",
+							"core:mage" : "core:enchanter",
+							"core:archMage" : "core:enchanter",
+							"core:gog" : "core:magog",
+							"core:lich" : "core:powerLich",
+							"core:beholder" : "core:evilEye",
+							"core:medusa" : "core:medusaQueen",
+							"core:orc" : "core:orcChieftain",
+							"core:cyclop" : "core:cyclopKing",
+							"grove:moonhunter" : "grove:moonslayer",
+							"grove:groveguard" : "grove:grovekeeper",
+							"grove:spiderprincess" : "grove:spiderqueen",
+							"core:waterElemental" : "core:iceElemental",
+							"core:airElemental" : "core:stormElemental"
 						},
-						"removeObject": true,
-						"limiter": {
-							"anyOf": [
+						"removeObject" : true,
+						"limiter" : {
+							"anyOf" : [
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:archer",
-											"amount": 1
+											"type" : "core:archer",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:woodElf",
-											"amount": 1
+											"type" : "core:woodElf",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:grandElf",
-											"amount": 1
+											"type" : "core:grandElf",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:mage",
-											"amount": 1
+											"type" : "core:mage",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:archMage",
-											"amount": 1
+											"type" : "core:archMage",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:gog",
-											"amount": 1
+											"type" : "core:gog",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:lich",
-											"amount": 1
+											"type" : "core:lich",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:beholder",
-											"amount": 1
+											"type" : "core:beholder",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:medusa",
-											"amount": 1
+											"type" : "core:medusa",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:orc",
-											"amount": 1
+											"type" : "core:orc",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:cyclop",
-											"amount": 1
+											"type" : "core:cyclop",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "grove:moonhunter",
-											"amount": 1
+											"type" : "grove:moonhunter",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "grove:groveguard",
-											"amount": 1
+											"type" : "grove:groveguard",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "grove:spiderprincess",
-											"amount": 1
+											"type" : "grove:spiderprincess",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:waterElemental",
-											"amount": 1
+											"type" : "core:waterElemental",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:airElemental",
-											"amount": 1
+											"type" : "core:airElemental",
+											"amount" : 1
 										}
 									]
 								}
@@ -199,29 +199,29 @@
 						}
 					}
 				],
-				"onEmptyMessage": "No creatures in your army can be transformed here."
+				"onEmptyMessage" : "No creatures in your army can be transformed here."
 			},
-			"waterOfLife": {
-				"name": "Water of Life",
-				"aiValue": 10000,
-				"rmg": {
-					"value": 10000,
-					"rarity": 25,
-					"mapLimit": 1,
-					"zoneLimit": 1
+			"waterOfLife" : {
+				"name" : "Water of Life",
+				"aiValue" : 10000,
+				"rmg" : {
+					"value" : 10000,
+					"rarity" : 25,
+					"mapLimit" : 1,
+					"zoneLimit" : 1
 				},
-				"templates": {
-					"normal": {
-						"animation": "grove/zball6.def",
-						"mask": [
+				"templates" : {
+					"normal" : {
+						"animation" : "grove/zball6.def",
+						"mask" : [
 							"VA"
 						],
-						"visitableFrom": [
+						"visitableFrom" : [
 							"+++",
 							"+-+",
 							"+++"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dirt",
 							"sand",
 							"grass",
@@ -233,149 +233,149 @@
 						]
 					}
 				},
-				"visitMode": "once",
-				"selectMode": "selectFirst",
-				"canRefuse": false,
-				"rewards": [
+				"visitMode" : "once",
+				"selectMode" : "selectFirst",
+				"canRefuse" : false,
+				"rewards" : [
 					{
-						"message": "Water of Life transforms all eligible stacks in your army, preserving their numbers and 75% of their experience.",
-						"changeCreatures": {
-							"core:skeleton": "core:pikeman",
-							"core:skeletonWarrior": "core:halberdier",
-							"core:walkingDead": "core:archer",
-							"core:zombieLord": "core:marksman",
-							"core:wight": "core:rogue",
-							"core:wraith": "core:rogue",
-							"core:vampire": "core:monk",
-							"core:vampireLord": "core:zealot",
-							"core:lich": "core:mage",
-							"core:powerLich": "core:archMage",
-							"core:blackKnight": "core:cavalier",
-							"core:dreadKnight": "core:champion",
-							"core:boneDragon": "core:greenDragon",
-							"core:ghostDragon": "core:goldDragon",
-							"core:mummy": "core:mage"
+						"message" : "Water of Life transforms all eligible stacks in your army, preserving their numbers and 75% of their experience.",
+						"changeCreatures" : {
+							"core:skeleton" : "core:pikeman",
+							"core:skeletonWarrior" : "core:halberdier",
+							"core:walkingDead" : "core:archer",
+							"core:zombieLord" : "core:marksman",
+							"core:wight" : "core:rogue",
+							"core:wraith" : "core:rogue",
+							"core:vampire" : "core:monk",
+							"core:vampireLord" : "core:zealot",
+							"core:lich" : "core:mage",
+							"core:powerLich" : "core:archMage",
+							"core:blackKnight" : "core:cavalier",
+							"core:dreadKnight" : "core:champion",
+							"core:boneDragon" : "core:greenDragon",
+							"core:ghostDragon" : "core:goldDragon",
+							"core:mummy" : "core:mage"
 						},
-						"removeObject": true,
-						"limiter": {
-							"anyOf": [
+						"removeObject" : true,
+						"limiter" : {
+							"anyOf" : [
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:skeleton",
-											"amount": 1
+											"type" : "core:skeleton",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:skeletonWarrior",
-											"amount": 1
+											"type" : "core:skeletonWarrior",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:walkingDead",
-											"amount": 1
+											"type" : "core:walkingDead",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:zombieLord",
-											"amount": 1
+											"type" : "core:zombieLord",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:wight",
-											"amount": 1
+											"type" : "core:wight",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:wraith",
-											"amount": 1
+											"type" : "core:wraith",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:vampire",
-											"amount": 1
+											"type" : "core:vampire",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:vampireLord",
-											"amount": 1
+											"type" : "core:vampireLord",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:lich",
-											"amount": 1
+											"type" : "core:lich",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:powerLich",
-											"amount": 1
+											"type" : "core:powerLich",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:blackKnight",
-											"amount": 1
+											"type" : "core:blackKnight",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:dreadKnight",
-											"amount": 1
+											"type" : "core:dreadKnight",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:boneDragon",
-											"amount": 1
+											"type" : "core:boneDragon",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:ghostDragon",
-											"amount": 1
+											"type" : "core:ghostDragon",
+											"amount" : 1
 										}
 									]
 								},
 								{
-									"creatures": [
+									"creatures" : [
 										{
-											"type": "core:mummy",
-											"amount": 1
+											"type" : "core:mummy",
+											"amount" : 1
 										}
 									]
 								}
@@ -383,7 +383,7 @@
 						}
 					}
 				],
-				"onEmptyMessage": "No creatures in your army can be transformed here."
+				"onEmptyMessage" : "No creatures in your army can be transformed here."
 			}
 		}
 	}

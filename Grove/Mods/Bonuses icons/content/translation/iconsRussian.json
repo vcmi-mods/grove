@@ -1,8 +1,8 @@
 {
-	"creatures.grove.nightFalcon.bonus.dummyIcon": "{Боевая машина}\nНе наносит ответных ударов.",
-	"creatures.grove.nightFalcon.bonus.warmachine": "{Боевая машина}\nОбстреливает вражеские отряды.",
-	"creatures.grove.moonslayer.bonus.spellPoison": "{Заклинание после атаки}\n50% вероятности метнуть отравленный нож.",
-	"creatures.grove.spiderqueen.bonus.spellPoison": "{Заклинание после атаки}\n50% вероятности выпустить отравленную стрелу.",
-	"creatures.grove.spiderprincess.bonus.castsDispelHelpful": "{Чародей}\nМожет рассеивать полезные заклинания каждые 5 ходов.",
-	"creatures.grove.spiderqueen.bonus.castsDispelHelpful": "{Чародей}\nМожет рассеивать полезные заклинания каждые 3 ходов."
+	"creatures.grove.nightFalcon.bonus.dummyIcon" : "{Боевая машина}\nНе наносит ответных ударов.",
+	"creatures.grove.nightFalcon.bonus.warmachine" : "{Боевая машина}\nОбстреливает вражеские отряды.",
+	"creatures.grove.moonslayer.bonus.spellPoison" : "{Заклинание после атаки}\n50% вероятности метнуть отравленный нож.",
+	"creatures.grove.spiderqueen.bonus.spellPoison" : "{Заклинание после атаки}\n50% вероятности выпустить отравленную стрелу.",
+	"creatures.grove.spiderprincess.bonus.castsDispelHelpful" : "{Чародей}\nМожет рассеивать полезные заклинания каждые 5 ходов.",
+	"creatures.grove.spiderqueen.bonus.castsDispelHelpful" : "{Чародей}\nМожет рассеивать полезные заклинания каждые 3 ходов."
 }

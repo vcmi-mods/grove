@@ -1,8 +1,8 @@
 {
-	"hero.grove.01kyorlin.specialty.description": "英雄每达到完整的4级，暗夜德鲁伊和德鲁伊长老的攻击力和防御力提高20%。其速度提高1点。",
-	"hero.grove.03shebali.specialty.description": "英雄每达到完整的2级，月之猎手和月之杀手的攻击力和防御力提高20%。其速度提高1点。",
-	"hero.grove.05phindara.specialty.description": "英雄每达到完整的5级，蜥蜴骑兵和蜥蜴骑士的攻击力和防御力提高20%。其速度提高1点。",
-	"hero.grove.07sithyrr.specialty.description": "英雄每达到完整的5级，弩车的攻击力和防御力提高30%。",
-	"hero.grove.artehel.specialty.description": "英雄每提升满6级，树芒的攻击力和防御力提高20%，并使其速度提高1点。",
-	"hero.grove.09jabress.specialty.description": "施放虚弱无力时，使1–2级生物的攻击力额外降低4点，3–4级降低6点，5–6级降低8点，7级降低10点。"
+	"hero.grove.01kyorlin.specialty.description" : "英雄每达到完整的4级，暗夜德鲁伊和德鲁伊长老的攻击力和防御力提高20%。其速度提高1点。",
+	"hero.grove.03shebali.specialty.description" : "英雄每达到完整的2级，月之猎手和月之杀手的攻击力和防御力提高20%。其速度提高1点。",
+	"hero.grove.05phindara.specialty.description" : "英雄每达到完整的5级，蜥蜴骑兵和蜥蜴骑士的攻击力和防御力提高20%。其速度提高1点。",
+	"hero.grove.07sithyrr.specialty.description" : "英雄每达到完整的5级，弩车的攻击力和防御力提高30%。",
+	"hero.grove.artehel.specialty.description" : "英雄每提升满6级，树芒的攻击力和防御力提高20%，并使其速度提高1点。",
+	"hero.grove.09jabress.specialty.description" : "施放虚弱无力时，使1–2级生物的攻击力额外降低4点，3–4级降低6点，5–6级降低8点，7级降低10点。"
 }

@@ -1,16 +1,16 @@
 {
-	"name": "WoG Creatures Compatibility",
-	"description": "Restores historical Grove transformations for the corresponding WoG creature module.",
-	"author": "Grove restoration contributors",
-	"version": "1.0.0",
-	"modType": "Compatibility",
-	"depends": [
+	"name" : "WoG Creatures Compatibility",
+	"description" : "Restores historical Grove transformations for the corresponding WoG creature module.",
+	"author" : "Grove restoration contributors",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+	"depends" : [
 		"wake-of-gods.creatures"
 	],
-	"compatibility": {
-		"min": "1.8.0"
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"objects": [
+	"objects" : [
 		"config/grove/wogCreaturesTransformations.json"
 	]
 }

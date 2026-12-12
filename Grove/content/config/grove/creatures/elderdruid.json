@@ -51,7 +51,10 @@
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "slow",
 				"val" : 20,
-				"addInfo" : [ 0, 2 ]
+				"addInfo" : [
+					0,
+					2
+				]
 			},
 			"petrify" : {
 				"type" : "SPELL_AFTER_ATTACK",

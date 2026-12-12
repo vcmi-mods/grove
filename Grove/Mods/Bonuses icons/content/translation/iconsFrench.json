@@ -1,8 +1,8 @@
 {
-	"creatures.grove.nightFalcon.bonus.dummyIcon": "{Machine de guerre}\nNe peut pas riposter.",
-	"creatures.grove.nightFalcon.bonus.warmachine": "{Machine de guerre}\nTire des projectiles sur les troupes ennemies.",
-	"creatures.grove.moonslayer.bonus.spellPoison": "{Sort après attaque}\n50 % de chances de lancer un couteau empoisonné.",
-	"creatures.grove.spiderqueen.bonus.spellPoison": "{Sort après attaque}\n50 % de chances de tirer une flèche empoisonnée.",
-	"creatures.grove.spiderprincess.bonus.castsDispelHelpful": "{Enchanteur}\nPeut dissiper les sorts bénéfiques tous les 5 tours.",
-	"creatures.grove.spiderqueen.bonus.castsDispelHelpful": "{Enchanteur}\nPeut dissiper les sorts bénéfiques tous les 3 tours."
+	"creatures.grove.nightFalcon.bonus.dummyIcon" : "{Machine de guerre}\nNe peut pas riposter.",
+	"creatures.grove.nightFalcon.bonus.warmachine" : "{Machine de guerre}\nTire des projectiles sur les troupes ennemies.",
+	"creatures.grove.moonslayer.bonus.spellPoison" : "{Sort après attaque}\n50 % de chances de lancer un couteau empoisonné.",
+	"creatures.grove.spiderqueen.bonus.spellPoison" : "{Sort après attaque}\n50 % de chances de tirer une flèche empoisonnée.",
+	"creatures.grove.spiderprincess.bonus.castsDispelHelpful" : "{Enchanteur}\nPeut dissiper les sorts bénéfiques tous les 5 tours.",
+	"creatures.grove.spiderqueen.bonus.castsDispelHelpful" : "{Enchanteur}\nPeut dissiper les sorts bénéfiques tous les 3 tours."
 }

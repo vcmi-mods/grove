@@ -1,8 +1,8 @@
 {
-	"hero.grove.01kyorlin.specialty.description": "Zwiększa atak i obronę Nocnych Druidów i Starszych Druidów o 20% za każde pełne 4 poziomy bohatera. Zwiększa ich szybkość o 1.",
-	"hero.grove.03shebali.specialty.description": "Zwiększa atak i obronę Łowców i Księżycowych Zabójców o 20% za każde pełne 2 poziomy bohatera. Zwiększa ich szybkość o 1.",
-	"hero.grove.05phindara.specialty.description": "Zwiększa atak i obronę Jaszczurzych Jeźdźców i Jaszczurzych Czempionów o 20% za każde pełne 5 poziomy bohatera. Zwiększa ich szybkość o 1.",
-	"hero.grove.07sithyrr.specialty.description": "Zwiększa atak i obronę balist o 30% za każde pełne 5 poziomy bohatera.",
-	"hero.grove.artehel.specialty.description": "Zwiększa atak i obronę Prastarych Entów o 20% za każde pełne 6 poziomów bohatera. Zwiększa ich szybkość o 1.",
-	"hero.grove.09jabress.specialty.description": "Rzuca Osłabienie z dodatkową redukcją ataku o 4 dla stworzeń poziomów 1–2, o 6 dla poziomów 3–4, o 8 dla poziomów 5–6 i o 10 dla poziomu 7."
+	"hero.grove.01kyorlin.specialty.description" : "Zwiększa atak i obronę Nocnych Druidów i Starszych Druidów o 20% za każde pełne 4 poziomy bohatera. Zwiększa ich szybkość o 1.",
+	"hero.grove.03shebali.specialty.description" : "Zwiększa atak i obronę Łowców i Księżycowych Zabójców o 20% za każde pełne 2 poziomy bohatera. Zwiększa ich szybkość o 1.",
+	"hero.grove.05phindara.specialty.description" : "Zwiększa atak i obronę Jaszczurzych Jeźdźców i Jaszczurzych Czempionów o 20% za każde pełne 5 poziomy bohatera. Zwiększa ich szybkość o 1.",
+	"hero.grove.07sithyrr.specialty.description" : "Zwiększa atak i obronę balist o 30% za każde pełne 5 poziomy bohatera.",
+	"hero.grove.artehel.specialty.description" : "Zwiększa atak i obronę Prastarych Entów o 20% za każde pełne 6 poziomów bohatera. Zwiększa ich szybkość o 1.",
+	"hero.grove.09jabress.specialty.description" : "Rzuca Osłabienie z dodatkową redukcją ataku o 4 dla stworzeń poziomów 1–2, o 6 dla poziomów 3–4, o 8 dla poziomów 5–6 i o 10 dla poziomu 7."
 }

@@ -1,40 +1,40 @@
 {
-	"name": "HotA First Aid Compatibility",
-	"description": "Updates the description of Vlos when the HotA First Aid skill module is active. Uses the native secondary skill specialty.",
-	"author": "Grove restoration contributors",
-	"version": "1.0.0",
-	"modType": "Compatibility",
-	"depends": [
+	"name" : "HotA First Aid Compatibility",
+	"description" : "Updates the description of Vlos when the HotA First Aid skill module is active. Uses the native secondary skill specialty.",
+	"author" : "Grove restoration contributors",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+	"depends" : [
 		"hota.gamebalance.skills.firstaid"
 	],
-	"compatibility": {
-		"min": "1.8.0"
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"heroes": [
+	"heroes" : [
 		"config/grove/hotaFirstAidHeroes.json"
 	],
-	"polish": {
-		"translations": [
+	"polish" : {
+		"translations" : [
 			"translation/firstAidPolish.json"
 		]
 	},
-	"german": {
-		"translations": [
+	"german" : {
+		"translations" : [
 			"translation/firstAidGerman.json"
 		]
 	},
-	"french": {
-		"translations": [
+	"french" : {
+		"translations" : [
 			"translation/firstAidFrench.json"
 		]
 	},
-	"russian": {
-		"translations": [
+	"russian" : {
+		"translations" : [
 			"translation/firstAidRussian.json"
 		]
 	},
-	"chinese": {
-		"translations": [
+	"chinese" : {
+		"translations" : [
 			"translation/firstAidChinese.json"
 		]
 	}

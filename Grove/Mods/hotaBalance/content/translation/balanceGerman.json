@@ -1,8 +1,8 @@
 {
-	"hero.grove.01kyorlin.specialty.description": "Erhöht Angriff und Verteidigung von Nachtdruiden und Altdruiden um 20% je 4 volle Heldenstufen. Erhöht ihre Geschwindigkeit um 1.",
-	"hero.grove.03shebali.specialty.description": "Erhöht Angriff und Verteidigung von Mondjäger und Mondtöter um 20% je 2 volle Heldenstufen. Erhöht ihre Geschwindigkeit um 1.",
-	"hero.grove.05phindara.specialty.description": "Erhöht Angriff und Verteidigung von Basiliskenreiter und Basilisken-Champions um 20% je 5 volle Heldenstufen. Erhöht ihre Geschwindigkeit um 1.",
-	"hero.grove.07sithyrr.specialty.description": "Erhöht Angriff und Verteidigung von Ballisten um 30% je 5 volle Heldenstufen.",
-	"hero.grove.artehel.specialty.description": "Erhöht Angriff und Verteidigung der Baumbärte um 20 % je 6 volle Heldenstufen. Erhöht ihre Geschwindigkeit um 1.",
-	"hero.grove.09jabress.specialty.description": "Wirkt Schwäche mit einer zusätzlichen Verringerung des Angriffs um 4 bei Kreaturen der Stufen 1–2, um 6 bei Stufen 3–4, um 8 bei Stufen 5–6 und um 10 bei Stufe 7."
+	"hero.grove.01kyorlin.specialty.description" : "Erhöht Angriff und Verteidigung von Nachtdruiden und Altdruiden um 20% je 4 volle Heldenstufen. Erhöht ihre Geschwindigkeit um 1.",
+	"hero.grove.03shebali.specialty.description" : "Erhöht Angriff und Verteidigung von Mondjäger und Mondtöter um 20% je 2 volle Heldenstufen. Erhöht ihre Geschwindigkeit um 1.",
+	"hero.grove.05phindara.specialty.description" : "Erhöht Angriff und Verteidigung von Basiliskenreiter und Basilisken-Champions um 20% je 5 volle Heldenstufen. Erhöht ihre Geschwindigkeit um 1.",
+	"hero.grove.07sithyrr.specialty.description" : "Erhöht Angriff und Verteidigung von Ballisten um 30% je 5 volle Heldenstufen.",
+	"hero.grove.artehel.specialty.description" : "Erhöht Angriff und Verteidigung der Baumbärte um 20 % je 6 volle Heldenstufen. Erhöht ihre Geschwindigkeit um 1.",
+	"hero.grove.09jabress.specialty.description" : "Wirkt Schwäche mit einer zusätzlichen Verringerung des Angriffs um 4 bei Kreaturen der Stufen 1–2, um 6 bei Stufen 3–4, um 8 bei Stufen 5–6 und um 10 bei Stufe 7."
 }

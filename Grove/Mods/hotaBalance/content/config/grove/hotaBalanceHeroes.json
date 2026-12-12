@@ -1,58 +1,58 @@
 {
-	"grove:01kyorlin": {
-		"specialty": {
-			"stepSize": 20
+	"grove:01kyorlin" : {
+		"specialty" : {
+			"stepSize" : 20
 		},
-		"texts": {
-			"specialty": {
-				"description": "Increases the Attack and Defense of Night Druids and Elder Druids by 20% for each completed group of 4 hero levels. Increases their Speed by 1."
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Attack and Defense of Night Druids and Elder Druids by 20% for each completed group of 4 hero levels. Increases their Speed by 1."
 			}
 		}
 	},
-	"grove:03shebali": {
-		"specialty": {
-			"stepSize": 20
+	"grove:03shebali" : {
+		"specialty" : {
+			"stepSize" : 20
 		},
-		"texts": {
-			"specialty": {
-				"description": "Increases the Attack and Defense of Moon Hunters and Moon Slayers by 20% for each completed group of 2 hero levels. Increases their Speed by 1."
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Attack and Defense of Moon Hunters and Moon Slayers by 20% for each completed group of 2 hero levels. Increases their Speed by 1."
 			}
 		}
 	},
-	"grove:05phindara": {
-		"specialty": {
-			"stepSize": 20
+	"grove:05phindara" : {
+		"specialty" : {
+			"stepSize" : 20
 		},
-		"texts": {
-			"specialty": {
-				"description": "Increases the Attack and Defense of Basilisk Riders and Basilisk Champions by 20% for each completed group of 5 hero levels. Increases their Speed by 1."
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Attack and Defense of Basilisk Riders and Basilisk Champions by 20% for each completed group of 5 hero levels. Increases their Speed by 1."
 			}
 		}
 	},
-	"grove:07sithyrr": {
-		"specialty": {
-			"stepSize": 30,
-			"creatureLevel": 5
+	"grove:07sithyrr" : {
+		"specialty" : {
+			"stepSize" : 30,
+			"creatureLevel" : 5
 		},
-		"texts": {
-			"specialty": {
-				"description": "Increases the Attack and Defense of Ballistas by 30% for each completed group of 5 hero levels."
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Attack and Defense of Ballistas by 30% for each completed group of 5 hero levels."
 			}
 		}
 	},
-	"grove:artehel": {
-		"specialty": {
-			"stepSize": 20
+	"grove:artehel" : {
+		"specialty" : {
+			"stepSize" : 20
 		},
-		"texts": {
-			"specialty": {
-				"description": "Increases the Attack and Defense of Treebeards by 20% for each completed group of 6 hero levels. Increases their Speed by 1."
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Attack and Defense of Treebeards by 20% for each completed group of 6 hero levels. Increases their Speed by 1."
 			}
 		}
 	},
-	"grove:09jabress": {
-		"specialty": {
-			"spellFixedValues": [
+	"grove:09jabress" : {
+		"specialty" : {
+			"spellFixedValues" : [
 				-4,
 				-4,
 				-6,
@@ -62,9 +62,9 @@
 				-10
 			]
 		},
-		"texts": {
-			"specialty": {
-				"description": "Casts Weakness with effect increased by 4 for level 1–2 creatures, by 6 for level 3–4 creatures, by 8 for level 5–6 creatures, and by 10 for level 7 creatures."
+		"texts" : {
+			"specialty" : {
+				"description" : "Casts Weakness with effect increased by 4 for level 1–2 creatures, by 6 for level 3–4 creatures, by 8 for level 5–6 creatures, and by 10 for level 7 creatures."
 			}
 		}
 	}

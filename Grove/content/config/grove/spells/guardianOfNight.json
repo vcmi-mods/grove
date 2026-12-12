@@ -1,45 +1,45 @@
 {
-	"guardianOfNight": {
-		"type": "combat",
-		"targetType": "NO_TARGET",
-		"name": "Guardian of Night",
-		"school": {
-			"air": false,
-			"earth": false,
-			"fire": false,
-			"water": false
+	"guardianOfNight" : {
+		"type" : "combat",
+		"targetType" : "NO_TARGET",
+		"name" : "Guardian of Night",
+		"school" : {
+			"air" : false,
+			"earth" : false,
+			"fire" : false,
+			"water" : false
 		},
-		"level": 0,
-		"power": 0,
-		"defaultGainChance": 0,
-		"flags": {
-			"indifferent": true,
-			"special": true
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"flags" : {
+			"indifferent" : true,
+			"special" : true
 		},
-		"levels": {
-			"base": {
-				"description": "Summons one temporary Faerie Dragon per point of Spell Power.",
-				"power": 1,
-				"cost": 0,
-				"range": "X",
-				"targetModifier": {
-					"smart": true
+		"levels" : {
+			"base" : {
+				"description" : "Summons one temporary Faerie Dragon per point of Spell Power.",
+				"power" : 1,
+				"cost" : 0,
+				"range" : "X",
+				"targetModifier" : {
+					"smart" : true
 				},
-				"battleEffects": {
-					"summon": {
-						"type": "grove:guardianSummon",
-						"id": "core:fairieDragon",
-						"exclusive": false,
-						"permanent": false,
-						"summonByHealth": false,
-						"summonSameUnit": false
+				"battleEffects" : {
+					"summon" : {
+						"type" : "grove:guardianSummon",
+						"id" : "core:fairieDragon",
+						"exclusive" : false,
+						"permanent" : false,
+						"summonByHealth" : false,
+						"summonSameUnit" : false
 					}
 				}
 			},
-			"none": {},
-			"basic": {},
-			"advanced": {},
-			"expert": {}
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
 		}
 	}
 }
